@@ -1,0 +1,5318 @@
+{
+  "_labels": {
+    "overview": "Product Overview",
+    "benefits": "Key Benefits",
+    "dosage": "Application Dosage",
+    "dosageNote": "For crop-specific dosage and application instructions, please refer to the approved product label or contact our technical team.",
+    "packs": "Available Pack Sizes",
+    "packsNote": "Please contact us for available pack sizes.",
+    "reference": "Indicative reference values from the product reference document. These are not guaranteed VRK Ecolife product specifications."
+  },
+  "ecofix-n3": {
+    "type": "Biofertilizer",
+    "intro": "A beneficial nitrogen-fixing biofertilizer that promotes root development, nutrient absorption and healthy crop growth.",
+    "overview": [
+      "EcoFix N3 is an Azospirillum-based biofertilizer that establishes a beneficial association with the roots of non-leguminous crops. It supports biological nitrogen fixation and promotes root development through naturally occurring plant growth-promoting compounds.",
+      "Its ability to improve root architecture helps plants absorb water and essential nutrients more efficiently, supporting crop development under challenging environmental conditions."
+    ],
+    "benefits": [
+      {
+        "t": "Biological nitrogen fixation",
+        "d": "Supports natural nitrogen supplementation."
+      },
+      {
+        "t": "Root development",
+        "d": "Promotes lateral roots and root hair formation."
+      },
+      {
+        "t": "Nutrient absorption",
+        "d": "Supports uptake of phosphorus, potassium and micronutrients."
+      },
+      {
+        "t": "Water absorption",
+        "d": "Improves the plant's ability to access soil moisture."
+      },
+      {
+        "t": "Stress tolerance",
+        "d": "Supports resilience against drought and salinity."
+      },
+      {
+        "t": "Crop development",
+        "d": "Encourages healthy vegetative growth."
+      },
+      {
+        "t": "Nutrient efficiency",
+        "d": "Complements existing fertilizer programmes."
+      }
+    ],
+    "sections": [
+      {
+        "h": "Technical Information",
+        "web": true,
+        "table": [
+          [
+            "Parameter",
+            "Details"
+          ],
+          [
+            "Active microorganism",
+            "Azospirillum"
+          ],
+          [
+            "Product type",
+            "Microbial biofertilizer"
+          ],
+          [
+            "Primary function",
+            "Nitrogen fixation and growth promotion"
+          ],
+          [
+            "Biological association",
+            "Associative root colonization"
+          ],
+          [
+            "Suitable crops",
+            "Cereals, grasses and other compatible non-leguminous crops"
+          ],
+          [
+            "Application methods",
+            "Seed treatment, root dipping, soil application"
+          ]
+        ]
+      },
+      {
+        "h": "Scientific Mode of Action",
+        "web": true,
+        "table": [
+          [
+            "Mechanism",
+            "Function"
+          ],
+          [
+            "Root colonization",
+            "Establishes a beneficial association around plant roots."
+          ],
+          [
+            "Nitrogen fixation",
+            "Nitrogenase activity supports conversion of atmospheric nitrogen under suitable low-oxygen conditions."
+          ],
+          [
+            "Auxin production",
+            "Supports lateral root and root hair development."
+          ],
+          [
+            "Growth regulation",
+            "Naturally produced gibberellins and cytokinins may support plant growth."
+          ],
+          [
+            "Root expansion",
+            "Increases the effective area available for water and nutrient absorption."
+          ]
+        ]
+      },
+      {
+        "h": "Agricultural Applications",
+        "web": true,
+        "list": [
+          "Wheat, maize, rice and sorghum.",
+          "Compatible grasses and non-leguminous crops.",
+          "Seed treatment before sowing.",
+          "Root dipping for transplanted crops.",
+          "Soil application near the root zone."
+        ]
+      },
+      {
+        "h": "Technical Considerations",
+        "list": [
+          "Maintain adequate viable microbial populations.",
+          "Ensure close contact with plant roots.",
+          "Use as a supplement to balanced crop fertilization.",
+          "The bacterial species, viable count and dosage are as stated on the approved product label."
+        ]
+      }
+    ]
+  },
+  "ecolife-ammonium-molybdate": {
+    "type": "Micronutrient",
+    "intro": "A water-soluble molybdenum fertilizer supporting nitrogen metabolism, protein formation and healthy crop development.",
+    "overview": [
+      "Ecolife Ammonium Molybdate supplies molybdenum, an essential micronutrient required in small quantities for important plant metabolic processes.",
+      "Molybdenum plays a significant role in biological nitrogen fixation and nitrate metabolism. It is particularly important for legumes, leafy vegetables and crops grown in soils with low molybdenum availability."
+    ],
+    "benefits": [
+      {
+        "t": "Helps correct molybdenum deficiency"
+      },
+      {
+        "t": "Supports biological nitrogen fixation"
+      },
+      {
+        "t": "Promotes efficient nitrate metabolism"
+      },
+      {
+        "t": "Supports amino acid and protein synthesis"
+      },
+      {
+        "t": "Encourages healthy root development"
+      },
+      {
+        "t": "Supports flowering and reproductive growth"
+      }
+    ],
+    "sections": [
+      {
+        "h": "Technical Information",
+        "web": true,
+        "table": [
+          [
+            "Parameter",
+            "Details"
+          ],
+          [
+            "Nutrient",
+            "Molybdenum (Mo)"
+          ],
+          [
+            "Formulation",
+            "Ammonium molybdate"
+          ],
+          [
+            "Physical form",
+            "Water-soluble crystalline powder"
+          ],
+          [
+            "Primary function",
+            "Nitrogen metabolism"
+          ],
+          [
+            "Soil availability",
+            "Generally lower in acidic soils"
+          ],
+          [
+            "Application",
+            "Foliar, soil and seed treatment"
+          ]
+        ]
+      },
+      {
+        "h": "Technical Composition",
+        "table": [
+          [
+            "Parameter",
+            "Reference information"
+          ],
+          [
+            "Common chemical form",
+            "Ammonium heptamolybdate"
+          ],
+          [
+            "Chemical formula",
+            "(NH₄)₆Mo₇O₂₄"
+          ],
+          [
+            "Solubility",
+            "Highly water-soluble"
+          ],
+          [
+            "Nutrient classification",
+            "Essential micronutrient"
+          ]
+        ]
+      },
+      {
+        "h": "Scientific Mode of Action",
+        "web": true,
+        "table": [
+          [
+            "Mechanism",
+            "Function"
+          ],
+          [
+            "Nitrogenase activity",
+            "Molybdenum supports the enzyme system used by nitrogen-fixing microorganisms."
+          ],
+          [
+            "Nitrate reductase",
+            "Supports the conversion of nitrate during nitrogen assimilation."
+          ],
+          [
+            "Protein formation",
+            "Efficient nitrogen metabolism supports amino acid and protein synthesis."
+          ],
+          [
+            "Plant development",
+            "Adequate molybdenum nutrition supports vegetative and reproductive growth."
+          ]
+        ]
+      },
+      {
+        "h": "Application Methods",
+        "web": true,
+        "text": [
+          "Foliar spraying, soil application and seed treatment, according to approved crop-specific recommendations."
+        ]
+      },
+      {
+        "h": "Precautions",
+        "web": true,
+        "warn": true,
+        "text": [
+          "Molybdenum is required in very small quantities. Excessive application may cause toxicity. Follow approved dosage recommendations."
+        ]
+      }
+    ]
+  },
+  "ecolife-boron": {
+    "type": "Micronutrient",
+    "intro": "A highly water-soluble boron fertilizer supporting flowering, pollination, fruit setting and healthy plant tissue development.",
+    "overview": [
+      "Ecolife Boron is formulated using Disodium Octaborate Tetrahydrate (DOT), a soluble source of boron for agricultural nutrition.",
+      "Boron is essential for cell wall formation, reproductive development, sugar transportation and nutrient regulation. Adequate boron nutrition is particularly important during flowering and fruit development."
+    ],
+    "benefits": [
+      {
+        "t": "Helps correct boron deficiency"
+      },
+      {
+        "t": "Supports cell wall formation"
+      },
+      {
+        "t": "Promotes pollen development and pollination"
+      },
+      {
+        "t": "Supports flowering and fruit setting"
+      },
+      {
+        "t": "Improves sugar transportation"
+      },
+      {
+        "t": "Supports calcium utilization"
+      },
+      {
+        "t": "Encourages healthy growing tissues"
+      }
+    ],
+    "sections": [
+      {
+        "h": "Technical Information",
+        "web": true,
+        "table": [
+          [
+            "Parameter",
+            "Details"
+          ],
+          [
+            "Nutrient",
+            "Boron (B)"
+          ],
+          [
+            "Formulation",
+            "Disodium Octaborate Tetrahydrate"
+          ],
+          [
+            "Abbreviation",
+            "DOT"
+          ],
+          [
+            "Solubility",
+            "Highly water-soluble"
+          ],
+          [
+            "Primary function",
+            "Reproductive and structural development"
+          ],
+          [
+            "Application",
+            "Foliar spray and approved soil application"
+          ]
+        ]
+      },
+      {
+        "h": "Technical Composition",
+        "table": [
+          [
+            "Parameter",
+            "Reference information"
+          ],
+          [
+            "Chemical name",
+            "Disodium Octaborate Tetrahydrate"
+          ],
+          [
+            "Nutrient classification",
+            "Micronutrient"
+          ],
+          [
+            "Application stages",
+            "Pre-flowering and fruit setting, where recommended"
+          ]
+        ]
+      },
+      {
+        "h": "Physiological Functions",
+        "web": true,
+        "table": [
+          [
+            "Function",
+            "Agricultural importance"
+          ],
+          [
+            "Cell wall development",
+            "Supports structural integrity and cell division."
+          ],
+          [
+            "Pollen development",
+            "Supports successful pollination and fertilization."
+          ],
+          [
+            "Sugar transportation",
+            "Supports movement of carbohydrates towards roots and fruits."
+          ],
+          [
+            "Nutrient regulation",
+            "Supports calcium movement and utilization."
+          ],
+          [
+            "Reproductive growth",
+            "Supports flower retention and fruit development."
+          ]
+        ]
+      },
+      {
+        "h": "Potential Deficiency Symptoms",
+        "list": [
+          "Distorted leaves.",
+          "Hollow stems.",
+          "Cracking of fruits or stems.",
+          "Poor reproductive development.",
+          "Flower and fruit drop."
+        ]
+      },
+      {
+        "h": "Application and Precautions",
+        "web": true,
+        "warn": true,
+        "list": [
+          "Foliar spraying and fertigation where approved.",
+          "Conduct a compatibility test before tank mixing.",
+          "Avoid excessive application.",
+          "Follow crop-specific dosage carefully because the margin between boron deficiency and toxicity is narrow."
+        ]
+      }
+    ]
+  },
+  "ecolife-comprehensive-nutri-kit": {
+    "type": "Integrated crop nutrition",
+    "intro": "A comprehensive crop nutrition kit combining essential nutrients, beneficial fungi and soil conditioners for improved soil health and plant development.",
+    "overview": [
+      "The Ecolife Comprehensive Nutri Kit combines magnesium sulphate, Vesicular-Arbuscular Mycorrhiza, humic acid and mixed micronutrients in a coordinated soil nutrition programme.",
+      "Each component performs a specific function, supporting photosynthesis, nutrient absorption, root development, soil structure and biological activity."
+    ],
+    "benefits": [
+      {
+        "t": "Provides coordinated plant nutrition"
+      },
+      {
+        "t": "Supports chlorophyll formation and photosynthesis"
+      },
+      {
+        "t": "Enhances root development"
+      },
+      {
+        "t": "Improves nutrient and water absorption"
+      },
+      {
+        "t": "Supports soil aeration and moisture retention"
+      },
+      {
+        "t": "Encourages beneficial soil biological activity"
+      },
+      {
+        "t": "Supports essential plant metabolic processes"
+      }
+    ],
+    "sections": [
+      {
+        "h": "Kit Composition (25 kg Comprehensive Nutri Kit)",
+        "web": true,
+        "table": [
+          [
+            "Component",
+            "Quantity",
+            "Primary function"
+          ],
+          [
+            "Magnesium sulphate",
+            "10 kg",
+            "Magnesium and sulphur nutrition"
+          ],
+          [
+            "VAM",
+            "5 kg",
+            "Root association and nutrient absorption"
+          ],
+          [
+            "Humic acid",
+            "5 kg",
+            "Soil conditioning and nutrient availability"
+          ],
+          [
+            "Mixed micronutrients",
+            "5 kg",
+            "Essential trace-element nutrition"
+          ],
+          [
+            "Total",
+            "25 kg",
+            "Integrated crop nutrition"
+          ]
+        ],
+        "note": "Component quantities as stated in the product document."
+      },
+      {
+        "h": "Magnesium Sulphate",
+        "list": [
+          "Magnesium supports chlorophyll formation.",
+          "Sulphur supports amino acid and protein synthesis.",
+          "Supports photosynthesis and enzyme activity."
+        ]
+      },
+      {
+        "h": "VAM",
+        "list": [
+          "Establishes a beneficial fungal association with plant roots.",
+          "Extends nutrient and water absorption through fungal hyphae.",
+          "Supports phosphorus uptake and soil aggregation."
+        ]
+      },
+      {
+        "h": "Humic Acid",
+        "list": [
+          "Improves soil structure and moisture retention.",
+          "Supports micronutrient availability through chelation.",
+          "Encourages root development."
+        ]
+      },
+      {
+        "h": "Mixed Micronutrients",
+        "list": [
+          "Depending on the supplied grade, the mixture may include zinc, iron, manganese, copper, boron and molybdenum.",
+          "These nutrients support enzyme activation, metabolic activity and healthy plant development."
+        ]
+      },
+      {
+        "h": "Application Guidance",
+        "web": true,
+        "list": [
+          "Intended for soil application.",
+          "Broadcasting or root-zone application may be used according to approved instructions.",
+          "Application quantity depends on crop, soil condition and manufacturer recommendations.",
+          "Confirm the micronutrient grade and component compatibility before application."
+        ]
+      }
+    ]
+  },
+  "ecolife-iron": {
+    "type": "Chelated micronutrient",
+    "intro": "A chelated iron fertilizer supporting chlorophyll formation, photosynthesis and correction of iron deficiency.",
+    "overview": [
+      "Ecolife Iron supplies iron through an EDTA-chelated formulation designed to maintain nutrient solubility and availability.",
+      "Iron is essential for chlorophyll synthesis, respiration and several plant metabolic processes. Chelation helps protect iron from reactions that may otherwise reduce its availability in the soil."
+    ],
+    "benefits": [
+      {
+        "t": "Helps correct iron deficiency"
+      },
+      {
+        "t": "Supports chlorophyll formation"
+      },
+      {
+        "t": "Promotes healthy green foliage"
+      },
+      {
+        "t": "Supports efficient photosynthesis"
+      },
+      {
+        "t": "Enhances essential enzyme activity"
+      },
+      {
+        "t": "Supports energy metabolism and plant growth"
+      }
+    ],
+    "sections": [
+      {
+        "h": "Technical Information",
+        "web": true,
+        "table": [
+          [
+            "Parameter",
+            "Details"
+          ],
+          [
+            "Nutrient",
+            "Iron (Fe)"
+          ],
+          [
+            "Formulation",
+            "Fe-EDTA"
+          ],
+          [
+            "Chelating agent",
+            "EDTA"
+          ],
+          [
+            "Primary function",
+            "Iron nutrition"
+          ],
+          [
+            "Deficiency indicator",
+            "Yellowing between veins of young leaves"
+          ],
+          [
+            "Absorption",
+            "Roots and leaves, depending on application"
+          ]
+        ]
+      },
+      {
+        "h": "Technical Characteristics",
+        "list": [
+          "EDTA stands for ethylenediaminetetraacetic acid.",
+          "Chelation binds iron ions into a soluble complex.",
+          "The complex helps limit reactions with soil carbonates and phosphates.",
+          "Performance depends on soil pH and application conditions."
+        ]
+      },
+      {
+        "h": "Scientific Mode of Action",
+        "web": true,
+        "table": [
+          [
+            "Mechanism",
+            "Function"
+          ],
+          [
+            "Chelation",
+            "Maintains iron in a more available form."
+          ],
+          [
+            "Nutrient absorption",
+            "Supports iron uptake by roots or leaves."
+          ],
+          [
+            "Chlorophyll synthesis",
+            "Supports enzymes involved in chlorophyll production."
+          ],
+          [
+            "Energy metabolism",
+            "Supports respiration and electron-transfer processes."
+          ]
+        ]
+      },
+      {
+        "h": "Iron Deficiency Indicators",
+        "list": [
+          "Interveinal chlorosis of young leaves.",
+          "Reduced green leaf colour.",
+          "Poor photosynthetic performance.",
+          "Reduced plant vigour."
+        ]
+      },
+      {
+        "h": "Application Guidance",
+        "web": true,
+        "text": [
+          "Follow the approved product label for iron concentration, application methods and crop-specific dosage. Suitability in highly alkaline soils should be evaluated carefully."
+        ]
+      }
+    ]
+  },
+  "ecolife-magnesium-sulphate": {
+    "type": "Secondary nutrient fertilizer",
+    "intro": "A water-soluble magnesium and sulphur fertilizer supporting photosynthesis, nutrient metabolism and healthy crop growth.",
+    "overview": [
+      "Ecolife Magnesium Sulphate provides magnesium and sulphur, two essential secondary nutrients required for plant development.",
+      "Magnesium is a central component of chlorophyll, while sulphur contributes to amino acid, protein and enzyme formation. Together, these nutrients support efficient photosynthesis and balanced plant nutrition."
+    ],
+    "benefits": [
+      {
+        "t": "Supplies magnesium and sulphur"
+      },
+      {
+        "t": "Helps correct nutrient deficiencies"
+      },
+      {
+        "t": "Supports chlorophyll formation"
+      },
+      {
+        "t": "Enhances photosynthetic activity"
+      },
+      {
+        "t": "Supports nitrogen and phosphorus utilization"
+      },
+      {
+        "t": "Promotes protein and enzyme synthesis"
+      },
+      {
+        "t": "Supports healthy fruit and vegetable development"
+      }
+    ],
+    "sections": [
+      {
+        "h": "Technical Information",
+        "web": true,
+        "table": [
+          [
+            "Parameter",
+            "Details"
+          ],
+          [
+            "Chemical name",
+            "Magnesium sulphate"
+          ],
+          [
+            "Chemical formula",
+            "MgSO₄"
+          ],
+          [
+            "Common hydrated form",
+            "MgSO₄·7H₂O"
+          ],
+          [
+            "Physical form",
+            "Water-soluble crystals"
+          ],
+          [
+            "Nutrient category",
+            "Secondary nutrients"
+          ],
+          [
+            "Application",
+            "Soil, foliar and fertigation"
+          ]
+        ]
+      },
+      {
+        "h": "Nutrient Functions",
+        "web": true,
+        "table": [
+          [
+            "Magnesium",
+            "Sulphur"
+          ],
+          [
+            "Chlorophyll formation",
+            "Amino acid synthesis"
+          ],
+          [
+            "Photosynthesis",
+            "Protein formation"
+          ],
+          [
+            "Enzyme activation",
+            "Enzyme function"
+          ],
+          [
+            "Nutrient transport",
+            "Plant metabolism"
+          ]
+        ]
+      },
+      {
+        "h": "Deficiency Identification",
+        "text": [
+          "Magnesium is mobile within plants. Consequently, deficiency symptoms often appear first on older leaves as interveinal yellowing."
+        ]
+      },
+      {
+        "h": "Application Methods",
+        "web": true,
+        "list": [
+          "Soil broadcasting and incorporation.",
+          "Foliar application for suitable deficiency-correction programmes.",
+          "Fertigation through compatible drip irrigation systems."
+        ]
+      },
+      {
+        "h": "Precautions",
+        "web": true,
+        "warn": true,
+        "text": [
+          "Base application rates on crop requirements, soil testing and approved manufacturer recommendations. Magnesium sulphate is not a substitute for soil liming."
+        ]
+      }
+    ]
+  },
+  "ecolife-sulphur-90-wdg": {
+    "type": "Secondary nutrient fertilizer",
+    "intro": "A concentrated elemental sulphur formulation in water-dispersible granules, supporting sulphur nutrition and efficient nitrogen utilization.",
+    "overview": [
+      "Ecolife Sulphur 90% WDG contains elemental sulphur in a water-dispersible granular formulation.",
+      "Soil microorganisms gradually convert elemental sulphur into plant-available sulphate. This supports sulphur nutrition, protein formation and essential metabolic processes, particularly in crops with higher sulphur requirements."
+    ],
+    "benefits": [
+      {
+        "t": "Supplies concentrated elemental sulphur"
+      },
+      {
+        "t": "Supports protein and amino acid formation"
+      },
+      {
+        "t": "Promotes efficient nitrogen utilization"
+      },
+      {
+        "t": "Supports chlorophyll formation"
+      },
+      {
+        "t": "Supports oil formation in oilseed crops"
+      },
+      {
+        "t": "Provides gradual sulphur availability through microbial oxidation"
+      },
+      {
+        "t": "May support nutrient availability in suitable alkaline soils"
+      }
+    ],
+    "sections": [
+      {
+        "h": "Technical Information",
+        "web": true,
+        "table": [
+          [
+            "Parameter",
+            "Details"
+          ],
+          [
+            "Elemental sulphur",
+            "Minimum 90% by weight, as stated in the product document"
+          ],
+          [
+            "Formulation",
+            "WDG"
+          ],
+          [
+            "Full form",
+            "Water-Dispersible Granules"
+          ],
+          [
+            "Nutrient category",
+            "Secondary nutrient"
+          ],
+          [
+            "Plant-available form",
+            "Sulphate"
+          ],
+          [
+            "Conversion mechanism",
+            "Microbial oxidation"
+          ]
+        ]
+      },
+      {
+        "h": "Agronomic Functions",
+        "web": true,
+        "table": [
+          [
+            "Function",
+            "Importance"
+          ],
+          [
+            "Amino acid formation",
+            "Supports cysteine and methionine synthesis."
+          ],
+          [
+            "Protein formation",
+            "Contributes to essential plant proteins."
+          ],
+          [
+            "Oilseed nutrition",
+            "Supports oil formation in mustard and groundnut."
+          ],
+          [
+            "Nitrogen efficiency",
+            "Supports coordinated nitrogen and sulphur metabolism."
+          ],
+          [
+            "Soil conditioning",
+            "Oxidation may reduce soil pH under suitable conditions."
+          ]
+        ]
+      },
+      {
+        "h": "Application and Precautions",
+        "web": true,
+        "warn": true,
+        "list": [
+          "Use only approved soil or foliar application methods.",
+          "WDG granules disperse in water; elemental sulphur does not truly dissolve.",
+          "Avoid foliar application during excessive heat.",
+          "Follow approved crop-specific dosage.",
+          "Confirm irrigation-system compatibility before fertigation."
+        ]
+      }
+    ]
+  },
+  "ecolife-zinc-sulphate-monohydrate": {
+    "type": "Micronutrient fertilizer",
+    "intro": "A water-soluble zinc and sulphur fertilizer supporting deficiency correction, enzyme activity and healthy crop development.",
+    "overview": [
+      "Ecolife Zinc Sulphate Monohydrate supplies zinc and sulphur in a soluble crystalline formulation.",
+      "Zinc is required for numerous plant enzymes, growth regulation and reproductive development. Sulphur contributes to amino acid and protein formation, supporting balanced crop nutrition."
+    ],
+    "benefits": [
+      {
+        "t": "Helps correct zinc deficiency"
+      },
+      {
+        "t": "Supplies zinc and sulphur"
+      },
+      {
+        "t": "Supports enzyme activation"
+      },
+      {
+        "t": "Promotes natural growth hormone production"
+      },
+      {
+        "t": "Supports chlorophyll formation"
+      },
+      {
+        "t": "Encourages flowering and seed development"
+      },
+      {
+        "t": "Supports environmental stress tolerance"
+      }
+    ],
+    "sections": [
+      {
+        "h": "Technical Information",
+        "web": true,
+        "table": [
+          [
+            "Parameter",
+            "Details"
+          ],
+          [
+            "Chemical formula",
+            "ZnSO₄·H₂O"
+          ],
+          [
+            "Formulation",
+            "Zinc sulphate monohydrate"
+          ],
+          [
+            "Physical form",
+            "Crystalline powder"
+          ],
+          [
+            "Solubility",
+            "Water-soluble"
+          ],
+          [
+            "Primary nutrients",
+            "Zinc and sulphur"
+          ],
+          [
+            "Application",
+            "Soil, foliar and suitable seed treatment"
+          ]
+        ]
+      },
+      {
+        "h": "Scientific Functions",
+        "web": true,
+        "table": [
+          [
+            "Function",
+            "Role"
+          ],
+          [
+            "Enzyme activation",
+            "Supports protein and carbohydrate metabolism."
+          ],
+          [
+            "Growth regulation",
+            "Supports auxin synthesis and normal stem development."
+          ],
+          [
+            "Photosynthesis",
+            "Contributes to chlorophyll-related metabolic processes."
+          ],
+          [
+            "Reproductive development",
+            "Supports flowering, fruit setting and seed formation."
+          ],
+          [
+            "Sulphur nutrition",
+            "Supports amino acid and protein synthesis."
+          ]
+        ]
+      },
+      {
+        "h": "Potential Zinc Deficiency Symptoms",
+        "list": [
+          "Stunted growth.",
+          "Interveinal chlorosis.",
+          "Poor fruit development.",
+          "Reduced seed formation."
+        ]
+      },
+      {
+        "h": "Soil Compatibility",
+        "text": [
+          "Zinc availability generally decreases as soil pH increases. Soil testing can help determine the appropriate zinc nutrition programme."
+        ]
+      },
+      {
+        "h": "Application Methods",
+        "web": true,
+        "text": [
+          "Basal soil application, foliar spraying and seed treatment where approved."
+        ]
+      }
+    ]
+  },
+  "ecolife-zinc": {
+    "type": "Chelated micronutrient",
+    "intro": "A chelated zinc fertilizer supporting nutrient availability, enzyme activity, root development and healthy plant growth.",
+    "overview": [
+      "Ecolife Zinc contains zinc bound to the chelating agent EDTA, helping maintain the nutrient in a soluble and plant-available form.",
+      "This formulation supports zinc nutrition in conditions where conventional zinc sources may become less available due to soil reactions."
+    ],
+    "benefits": [
+      {
+        "t": "Helps correct zinc deficiency"
+      },
+      {
+        "t": "Maintains zinc availability"
+      },
+      {
+        "t": "Supports enzyme activation"
+      },
+      {
+        "t": "Promotes root development"
+      },
+      {
+        "t": "Supports natural growth hormone synthesis"
+      },
+      {
+        "t": "Encourages normal stem and leaf development"
+      },
+      {
+        "t": "Supports environmental stress tolerance"
+      }
+    ],
+    "sections": [
+      {
+        "h": "Technical Information",
+        "web": true,
+        "table": [
+          [
+            "Parameter",
+            "Details"
+          ],
+          [
+            "Nutrient",
+            "Zinc (Zn)"
+          ],
+          [
+            "Formulation",
+            "Zn-EDTA"
+          ],
+          [
+            "Chelating agent",
+            "EDTA"
+          ],
+          [
+            "Nutrient classification",
+            "Micronutrient"
+          ],
+          [
+            "Primary function",
+            "Zinc nutrition and metabolic support"
+          ],
+          [
+            "Absorption",
+            "Roots and leaves"
+          ]
+        ]
+      },
+      {
+        "h": "Chelation Mechanism",
+        "web": true,
+        "text": [
+          "EDTA binds zinc ions into a soluble complex, helping reduce precipitation caused by interactions with phosphates, carbonates and other soil constituents."
+        ]
+      },
+      {
+        "h": "Technical Characteristics",
+        "list": [
+          "Chelated nutrient formulation.",
+          "Supports zinc solubility across a range of soil conditions.",
+          "The exact zinc concentration is as stated on the approved product label."
+        ]
+      },
+      {
+        "h": "Physiological Functions",
+        "web": true,
+        "table": [
+          [
+            "Function",
+            "Importance"
+          ],
+          [
+            "Enzyme activation",
+            "Supports essential metabolic reactions."
+          ],
+          [
+            "Protein synthesis",
+            "Supports plant tissue development."
+          ],
+          [
+            "Carbohydrate metabolism",
+            "Supports energy utilization."
+          ],
+          [
+            "Auxin synthesis",
+            "Supports root and shoot development."
+          ],
+          [
+            "Stress response",
+            "Supports resilience under environmental stress."
+          ]
+        ]
+      },
+      {
+        "h": "Potential Deficiency Indicators",
+        "list": [
+          "Small or distorted leaves.",
+          "Stunted growth.",
+          "Shortened internodes.",
+          "Yellowing between leaf veins."
+        ]
+      },
+      {
+        "h": "Application Guidance",
+        "web": true,
+        "text": [
+          "Use crop-specific approved application methods and dosage. Confirm compatibility before mixing with other agricultural inputs."
+        ]
+      }
+    ]
+  },
+  "ecophos-p": {
+    "type": "Biofertilizer",
+    "intro": "A microbial biofertilizer that helps convert unavailable soil phosphorus into a plant-available form.",
+    "overview": [
+      "EcoPhos is a phosphorus-solubilizing bacterial formulation designed to improve phosphorus availability in the root zone.",
+      "Beneficial microorganisms produce organic acids and enzymes that help release phosphorus from insoluble mineral and organic compounds. This supports nutrient cycling, root development and efficient utilization of existing soil phosphorus."
+    ],
+    "benefits": [
+      {
+        "t": "Improves phosphorus availability"
+      },
+      {
+        "t": "Supports root development"
+      },
+      {
+        "t": "Enhances nutrient absorption"
+      },
+      {
+        "t": "Encourages phosphorus cycling"
+      },
+      {
+        "t": "Supports beneficial microbial activity"
+      },
+      {
+        "t": "Improves utilization of existing soil phosphorus"
+      },
+      {
+        "t": "Complements balanced fertilizer programmes"
+      }
+    ],
+    "sections": [
+      {
+        "h": "Technical Information",
+        "web": true,
+        "table": [
+          [
+            "Parameter",
+            "Details"
+          ],
+          [
+            "Product type",
+            "Microbial biofertilizer"
+          ],
+          [
+            "Microbial category",
+            "PSB"
+          ],
+          [
+            "Target nutrient",
+            "Phosphorus (P)"
+          ],
+          [
+            "Primary mechanism",
+            "Organic acid and enzyme production"
+          ],
+          [
+            "Biological activity",
+            "Phosphate solubilization"
+          ],
+          [
+            "Functional area",
+            "Soil and root zone"
+          ]
+        ]
+      },
+      {
+        "h": "Scientific Mode of Action",
+        "web": true,
+        "table": [
+          [
+            "Mechanism",
+            "Function"
+          ],
+          [
+            "Organic acid production",
+            "Helps dissolve insoluble phosphate compounds."
+          ],
+          [
+            "Chelation",
+            "Binds calcium, iron and aluminium associated with fixed phosphorus."
+          ],
+          [
+            "Local pH modification",
+            "Supports phosphate release in the microbial environment."
+          ],
+          [
+            "Phosphatase activity",
+            "Releases phosphorus from organic compounds."
+          ],
+          [
+            "Phytase activity",
+            "Some PSB can release phosphorus from phytate."
+          ]
+        ]
+      },
+      {
+        "h": "Common Organic Acids Associated with PSB",
+        "list": [
+          "Gluconic acid.",
+          "Citric acid.",
+          "Lactic acid.",
+          "Oxalic acid."
+        ]
+      },
+      {
+        "h": "Commonly Studied PSB Microorganisms",
+        "text": [
+          "Bacillus, Pseudomonas and certain Rhizobium species are examples of microorganisms studied for phosphate solubilization."
+        ],
+        "note": "These are scientific examples, not confirmed EcoPhos ingredients."
+      },
+      {
+        "h": "Agricultural Importance",
+        "web": true,
+        "list": [
+          "Improves access to fixed soil phosphorus.",
+          "Supports plant energy metabolism and root development.",
+          "Encourages efficient phosphorus management.",
+          "Complements sustainable soil fertility programmes."
+        ]
+      },
+      {
+        "h": "Technical Verification",
+        "text": [
+          "The bacterial strains, viable count (CFU), carrier material, application method, dosage and shelf life are as stated on the approved product label."
+        ]
+      }
+    ]
+  },
+  "ecopotash-k": {
+    "type": "Biofertilizer",
+    "intro": "A beneficial microbial biofertilizer that mobilizes potassium locked within soil minerals.",
+    "overview": [
+      "EcoPotash-K contains potassium-mobilizing microorganisms that help release unavailable potassium from naturally occurring soil minerals.",
+      "Potassium is essential for water regulation, enzyme activity, nutrient transportation and crop quality. Microbial mobilization helps plants utilize existing soil potassium more efficiently."
+    ],
+    "benefits": [
+      {
+        "t": "Improves potassium availability"
+      },
+      {
+        "t": "Supports water regulation"
+      },
+      {
+        "t": "Promotes enzyme activity"
+      },
+      {
+        "t": "Supports nutrient transportation"
+      },
+      {
+        "t": "Encourages fruit and grain quality"
+      },
+      {
+        "t": "Supports drought and environmental stress tolerance"
+      },
+      {
+        "t": "Complements potassium fertilizer programmes"
+      }
+    ],
+    "sections": [
+      {
+        "h": "Technical Information",
+        "web": true,
+        "table": [
+          [
+            "Parameter",
+            "Details"
+          ],
+          [
+            "Microbial category",
+            "KMB"
+          ],
+          [
+            "Target nutrient",
+            "Potassium (K)"
+          ],
+          [
+            "Product type",
+            "Biofertilizer"
+          ],
+          [
+            "Primary mechanism",
+            "Mineral weathering and mobilization"
+          ],
+          [
+            "Functional area",
+            "Soil and rhizosphere"
+          ],
+          [
+            "Released nutrient form",
+            "Potassium ions (K⁺)"
+          ]
+        ]
+      },
+      {
+        "h": "Scientific Mode of Action",
+        "web": true,
+        "table": [
+          [
+            "Mechanism",
+            "Function"
+          ],
+          [
+            "Organic acid production",
+            "Supports breakdown of potassium-bearing minerals."
+          ],
+          [
+            "Chelation",
+            "Helps release potassium by interacting with mineral-associated ions."
+          ],
+          [
+            "Proton extrusion",
+            "Some microorganisms lower local pH to promote mineral dissolution."
+          ],
+          [
+            "Exopolysaccharide production",
+            "Supports mineral weathering and nutrient release."
+          ]
+        ]
+      },
+      {
+        "h": "Common Potassium-Bearing Soil Minerals",
+        "list": [
+          "Mica.",
+          "Feldspar.",
+          "Illite."
+        ]
+      },
+      {
+        "h": "Commonly Studied KMB Microorganisms",
+        "text": [
+          "Frateuria aurantia, certain Bacillus species and Paenibacillus species are examples studied for potassium mobilization."
+        ],
+        "note": "These are scientific examples; the strains in EcoPotash-K are as stated on the approved product label."
+      },
+      {
+        "h": "Physiological Importance of Potassium",
+        "web": true,
+        "list": [
+          "Regulation of stomatal opening and closing.",
+          "Water movement within plant tissues.",
+          "Enzyme activation.",
+          "Photosynthetic activity.",
+          "Fruit and grain development."
+        ]
+      },
+      {
+        "h": "Technical Considerations",
+        "text": [
+          "Performance depends on available soil minerals, microbial viability and environmental conditions. Use alongside an appropriate crop nutrition programme."
+        ]
+      }
+    ]
+  },
+  "ecosulf-s": {
+    "type": "Biofertilizer",
+    "intro": "A microbial biofertilizer supporting the conversion of unavailable sulphur into plant-available sulphate.",
+    "overview": [
+      "EcoSulf-S contains sulphur-solubilizing microorganisms that support biological sulphur cycling in the soil.",
+      "Through microbial oxidation and related processes, unavailable sulphur compounds can be converted into sulphate, which plants absorb through their roots. This supports protein formation, oilseed nutrition and balanced plant metabolism."
+    ],
+    "benefits": [
+      {
+        "t": "Improves sulphur availability"
+      },
+      {
+        "t": "Supports amino acid formation"
+      },
+      {
+        "t": "Promotes protein synthesis"
+      },
+      {
+        "t": "Supports oilseed crop nutrition"
+      },
+      {
+        "t": "Encourages biological nutrient cycling"
+      },
+      {
+        "t": "Supports soil nutrient availability"
+      },
+      {
+        "t": "Complements sulphur fertilizer programmes"
+      }
+    ],
+    "sections": [
+      {
+        "h": "Technical Information",
+        "web": true,
+        "table": [
+          [
+            "Parameter",
+            "Details"
+          ],
+          [
+            "Microbial category",
+            "SSB"
+          ],
+          [
+            "Target nutrient",
+            "Sulphur (S)"
+          ],
+          [
+            "Primary mechanism",
+            "Biological oxidation"
+          ],
+          [
+            "Plant-available form",
+            "Sulphate (SO₄²⁻)"
+          ],
+          [
+            "Product type",
+            "Microbial biofertilizer"
+          ],
+          [
+            "Agricultural relevance",
+            "Oilseeds, legumes and other compatible crops"
+          ]
+        ]
+      },
+      {
+        "h": "Scientific Mode of Action",
+        "web": true,
+        "table": [
+          [
+            "Mechanism",
+            "Function"
+          ],
+          [
+            "Sulphur oxidation",
+            "Converts elemental or reduced sulphur into sulphate."
+          ],
+          [
+            "Local acidification",
+            "May support nutrient availability in alkaline soil conditions."
+          ],
+          [
+            "Organic acid activity",
+            "Some microorganisms support sulphur mobilization through acid production."
+          ],
+          [
+            "Enzymatic activity",
+            "Supports release of sulphur from certain organic compounds."
+          ]
+        ]
+      },
+      {
+        "h": "Sulphur Nutrition Functions",
+        "list": [
+          "Cysteine and methionine formation.",
+          "Protein synthesis.",
+          "Vitamin formation.",
+          "Oil formation in oilseed crops.",
+          "Coordinated plant nutrient metabolism."
+        ]
+      },
+      {
+        "h": "Relevant Crops",
+        "web": true,
+        "text": [
+          "Mustard, sunflower, soybean and other crops requiring adequate sulphur nutrition."
+        ]
+      },
+      {
+        "h": "Scientific Reference Organisms",
+        "text": [
+          "Thiobacillus and Acidithiobacillus are commonly studied sulphur-oxidizing bacteria."
+        ],
+        "note": "These are scientific examples; the microorganisms in EcoSulf-S are as stated on the approved product label."
+      },
+      {
+        "h": "Technical Considerations",
+        "text": [
+          "Microbial activity depends on soil conditions, available sulphur sources and microbial viability."
+        ]
+      }
+    ]
+  },
+  "ecovam": {
+    "type": "Fungal biofertilizer",
+    "intro": "A beneficial fungal biofertilizer that extends the effective nutrient and water absorption capacity of plant roots.",
+    "overview": [
+      "EcoVAM is based on Vesicular-Arbuscular Mycorrhiza, a beneficial fungal association that develops within compatible plant roots.",
+      "The fungal network extends into surrounding soil, allowing plants to access nutrients and water beyond the normal root absorption zone. This association supports phosphorus uptake, soil aggregation and resilience under environmental stress."
+    ],
+    "benefits": [
+      {
+        "t": "Enhances phosphorus absorption"
+      },
+      {
+        "t": "Supports zinc and copper uptake"
+      },
+      {
+        "t": "Improves water absorption"
+      },
+      {
+        "t": "Supports drought tolerance"
+      },
+      {
+        "t": "Extends the effective root absorption area"
+      },
+      {
+        "t": "Promotes soil aggregation and aeration"
+      },
+      {
+        "t": "Supports healthy root-zone development"
+      }
+    ],
+    "sections": [
+      {
+        "h": "Technical Information",
+        "web": true,
+        "table": [
+          [
+            "Parameter",
+            "Details"
+          ],
+          [
+            "Biological agent",
+            "Mycorrhizal fungi"
+          ],
+          [
+            "Product type",
+            "Fungal biofertilizer"
+          ],
+          [
+            "Association",
+            "Root symbiosis"
+          ],
+          [
+            "Primary structures",
+            "Arbuscules and fungal hyphae"
+          ],
+          [
+            "Main nutrient supported",
+            "Phosphorus"
+          ],
+          [
+            "Functional area",
+            "Plant roots and surrounding soil"
+          ]
+        ]
+      },
+      {
+        "h": "Biological Structures and Functions",
+        "web": true,
+        "table": [
+          [
+            "Structure",
+            "Function"
+          ],
+          [
+            "Arbuscules",
+            "Nutrient exchange between fungus and plant."
+          ],
+          [
+            "Vesicles",
+            "Storage structures formed by certain mycorrhizal fungi."
+          ],
+          [
+            "External hyphae",
+            "Extend into soil and absorb nutrients and water."
+          ],
+          [
+            "Root colonization",
+            "Establishes the beneficial association."
+          ]
+        ]
+      },
+      {
+        "h": "Scientific Mode of Action",
+        "flow": [
+          "Roots",
+          "Fungal network",
+          "Nutrients"
+        ],
+        "note": "Illustrative representation of mycorrhizal root association."
+      },
+      {
+        "h": "Nutrient Exchange Process",
+        "web": true,
+        "steps": [
+          "Fungi establish an association with compatible plant roots.",
+          "External hyphae explore surrounding soil.",
+          "Nutrients and water are transported towards the roots.",
+          "The plant supplies carbohydrates to the fungus.",
+          "The mutual association supports nutrient efficiency."
+        ]
+      },
+      {
+        "h": "Soil Health Benefits",
+        "text": [
+          "Fungal networks and associated biological compounds support soil aggregation, water infiltration and improved soil structure."
+        ]
+      },
+      {
+        "h": "Technical Considerations",
+        "text": [
+          "The fungal species, viable propagule count, carrier, crop compatibility and dosage are as stated on the approved product label."
+        ]
+      }
+    ]
+  },
+  "ecolfom": {
+    "type": "Organic fertilizer",
+    "intro": "A fermented liquid organic fertilizer supporting nutrient availability, plant growth and long-term soil health.",
+    "overview": [
+      "Eco LFOM is a liquid organic formulation produced through microbial fermentation of organic materials.",
+      "During fermentation, microorganisms break down complex organic matter into simpler compounds. The resulting liquid supports nutrient cycling, root-zone biological activity and healthy crop development."
+    ],
+    "benefits": [
+      {
+        "t": "Supports healthy vegetative growth"
+      },
+      {
+        "t": "Promotes root development"
+      },
+      {
+        "t": "Enhances nutrient availability"
+      },
+      {
+        "t": "Supports beneficial microbial activity"
+      },
+      {
+        "t": "Improves soil structure"
+      },
+      {
+        "t": "Supports moisture retention"
+      },
+      {
+        "t": "Encourages efficient nutrient utilization"
+      }
+    ],
+    "sections": [
+      {
+        "h": "Technical Information",
+        "web": true,
+        "table": [
+          [
+            "Parameter",
+            "Details"
+          ],
+          [
+            "Full form",
+            "Liquid Fermented Organic Manure"
+          ],
+          [
+            "Formulation",
+            "Liquid"
+          ],
+          [
+            "Production process",
+            "Microbial fermentation"
+          ],
+          [
+            "Primary role",
+            "Organic nutrition and soil conditioning"
+          ],
+          [
+            "Application",
+            "Foliar, soil drenching, fertigation and seed treatment where approved"
+          ]
+        ]
+      },
+      {
+        "h": "Raw Material Reference",
+        "table": [
+          [
+            "Organic material",
+            "Function"
+          ],
+          [
+            "Animal manure",
+            "Organic nutrient source"
+          ],
+          [
+            "Crop residues",
+            "Organic matter"
+          ],
+          [
+            "Oil cakes",
+            "Organic nutrient contribution"
+          ],
+          [
+            "Plant materials",
+            "Fermentable organic compounds"
+          ],
+          [
+            "Microbial cultures",
+            "Support fermentation"
+          ]
+        ],
+        "note": "These are general LFOM production materials, not a confirmed list of VRK Ecolife raw materials."
+      },
+      {
+        "h": "Potential Nutritional and Biological Components",
+        "list": [
+          "Macronutrients: nitrogen, phosphorus and potassium.",
+          "Micronutrients: zinc, boron, iron and manganese.",
+          "Organic acids.",
+          "Amino acids.",
+          "Fermentation-derived biological compounds."
+        ],
+        "note": "Exact concentrations and biological composition are as stated on the approved product label."
+      },
+      {
+        "h": "Production and Mode of Action",
+        "web": true,
+        "flow": [
+          "Organic raw materials",
+          "Controlled fermentation",
+          "Breakdown of complex organic compounds",
+          "Nutrient release",
+          "Soil and plant nutrition"
+        ]
+      },
+      {
+        "h": "Technical Characteristics",
+        "list": [
+          "Liquid organic formulation.",
+          "Typically neutral to slightly acidic, according to the reference document.",
+          "Supports soil biological activity.",
+          "Suitable for approved liquid application programmes."
+        ]
+      },
+      {
+        "h": "Application Methods",
+        "web": true,
+        "table": [
+          [
+            "Method",
+            "Purpose"
+          ],
+          [
+            "Foliar application",
+            "Supplementary leaf nutrition"
+          ],
+          [
+            "Soil drenching",
+            "Root-zone application"
+          ],
+          [
+            "Fertigation",
+            "Delivery through compatible irrigation systems"
+          ],
+          [
+            "Seed treatment",
+            "Early seedling support, where approved"
+          ]
+        ]
+      }
+    ]
+  },
+  "ecoprom": {
+    "type": "Organic fertilizer",
+    "intro": "A phosphorus-rich organic manure supporting gradual phosphorus availability, root development and improved soil fertility.",
+    "overview": [
+      "Eco PROM combines phosphorus-bearing materials with organic matter through a co-composting process.",
+      "Soil microorganisms help convert phosphorus from less available forms into forms that plants can absorb. The organic matter also supports soil structure, moisture retention and beneficial microbial activity."
+    ],
+    "benefits": [
+      {
+        "t": "Provides gradual phosphorus availability"
+      },
+      {
+        "t": "Supports strong root development"
+      },
+      {
+        "t": "Improves soil organic matter"
+      },
+      {
+        "t": "Supports soil structure and aeration"
+      },
+      {
+        "t": "Enhances moisture retention"
+      },
+      {
+        "t": "Encourages beneficial microbial activity"
+      },
+      {
+        "t": "Supports flowering and crop development"
+      }
+    ],
+    "sections": [
+      {
+        "h": "Technical Information",
+        "web": true,
+        "table": [
+          [
+            "Parameter",
+            "Details"
+          ],
+          [
+            "Full form",
+            "Phosphorus Rich Organic Manure"
+          ],
+          [
+            "Product category",
+            "Organic fertilizer"
+          ],
+          [
+            "Primary nutrient",
+            "Phosphorus"
+          ],
+          [
+            "Production method",
+            "Co-composting"
+          ],
+          [
+            "Nutrient release",
+            "Gradual"
+          ],
+          [
+            "Primary role",
+            "Phosphorus nutrition and soil conditioning"
+          ]
+        ]
+      },
+      {
+        "h": "Raw Material Reference",
+        "list": [
+          "Rock phosphate.",
+          "Animal manure.",
+          "Agricultural residues.",
+          "Press mud or other suitable organic materials."
+        ]
+      },
+      {
+        "h": "Scientific Mode of Action",
+        "web": true,
+        "table": [
+          [
+            "Process",
+            "Function"
+          ],
+          [
+            "Co-composting",
+            "Combines phosphorus-bearing materials with organic matter."
+          ],
+          [
+            "Microbial activity",
+            "Supports biological decomposition and phosphorus cycling."
+          ],
+          [
+            "Organic acid production",
+            "Helps mobilize less available phosphorus compounds."
+          ],
+          [
+            "Gradual nutrient release",
+            "Supports phosphorus availability over time."
+          ],
+          [
+            "Soil conditioning",
+            "Organic matter supports soil structure and moisture retention."
+          ]
+        ]
+      },
+      {
+        "h": "Agricultural Importance",
+        "list": [
+          "Root establishment.",
+          "Phosphorus nutrition.",
+          "Plant energy metabolism.",
+          "Flowering and reproductive development.",
+          "Long-term soil fertility management."
+        ]
+      },
+      {
+        "h": "Application Guidance",
+        "web": true,
+        "text": [
+          "Use as part of a balanced phosphorus nutrition programme. Application quantity, timing and placement should follow approved manufacturer recommendations."
+        ]
+      }
+    ]
+  },
+  "ecobion": {
+    "type": "Bio-stimulant",
+    "intro": "A concentrated animal-source amino acid biostimulant supporting plant metabolism, nutrient absorption and environmental stress tolerance.",
+    "overview": [
+      "EcoBion is an animal-source liquid protein hydrolysate containing 62.1% amino acids, as stated in the product document.",
+      "Produced through protein hydrolysis, it contains amino acids and peptides that support plant physiological processes, nutrient utilization and healthy vegetative development.",
+      "Its amino acid profile helps support plant resilience during challenging environmental conditions."
+    ],
+    "benefits": [
+      {
+        "t": "Supports plant metabolic activity"
+      },
+      {
+        "t": "Promotes root and shoot development"
+      },
+      {
+        "t": "Enhances nutrient absorption"
+      },
+      {
+        "t": "Supports chlorophyll formation"
+      },
+      {
+        "t": "Encourages efficient photosynthesis"
+      },
+      {
+        "t": "Supports drought and salinity tolerance"
+      },
+      {
+        "t": "Promotes healthy crop development"
+      }
+    ],
+    "sections": [
+      {
+        "h": "Technical Information",
+        "web": true,
+        "table": [
+          [
+            "Parameter",
+            "Details"
+          ],
+          [
+            "Formulation",
+            "Protein hydrolysate"
+          ],
+          [
+            "Source",
+            "Animal-derived"
+          ],
+          [
+            "Physical form",
+            "Liquid"
+          ],
+          [
+            "Amino acid content",
+            "62.1%, as stated in the product document"
+          ],
+          [
+            "Production process",
+            "Enzymatic hydrolysis"
+          ],
+          [
+            "Product category",
+            "Biostimulant"
+          ]
+        ]
+      },
+      {
+        "h": "Technical Composition",
+        "table": [
+          [
+            "Component",
+            "Function"
+          ],
+          [
+            "Free amino acids – 62.1%",
+            "Support plant metabolic processes"
+          ],
+          [
+            "Peptides",
+            "Protein-derived biological compounds"
+          ],
+          [
+            "Organic nitrogen",
+            "Supports nitrogen nutrition"
+          ],
+          [
+            "Proline and hydroxyproline",
+            "Associated with stress-response processes"
+          ]
+        ],
+        "note": "The measurement basis of the percentage and the individual amino acid profile are as stated on the approved product specification."
+      },
+      {
+        "h": "Production Process",
+        "flow": [
+          "Animal-source proteins",
+          "Enzymatic hydrolysis",
+          "Smaller peptides and amino acids",
+          "Concentrated liquid formulation"
+        ]
+      },
+      {
+        "h": "Scientific Mode of Action",
+        "web": true,
+        "table": [
+          [
+            "Mechanism",
+            "Function"
+          ],
+          [
+            "Natural chelation",
+            "Amino acids can interact with micronutrients and support availability."
+          ],
+          [
+            "Osmoprotection",
+            "Certain amino acids support cellular water balance."
+          ],
+          [
+            "Metabolic support",
+            "Provides building blocks associated with protein and enzyme formation."
+          ],
+          [
+            "Chlorophyll metabolism",
+            "Certain amino acids participate in chlorophyll synthesis pathways."
+          ],
+          [
+            "Stress response",
+            "Supports physiological resilience under challenging conditions."
+          ]
+        ]
+      },
+      {
+        "h": "Agronomic Importance",
+        "list": [
+          "Vegetative development.",
+          "Root growth.",
+          "Nutrient utilization.",
+          "Photosynthetic activity.",
+          "Environmental stress management.",
+          "Overall crop quality."
+        ]
+      },
+      {
+        "h": "Application Guidance",
+        "web": true,
+        "text": [
+          "Use approved crop-specific dosage and application methods."
+        ]
+      }
+    ]
+  },
+  "ecofix-n1": {
+    "type": "Biofertilizer",
+    "intro": "A nitrogen-fixing biofertilizer that supports natural nitrogen availability, root development and soil fertility.",
+    "overview": [
+      "EcoFix N1 is an Azotobacter-based biofertilizer that supports biological nitrogen fixation in the soil.",
+      "Unlike symbiotic nitrogen-fixing bacteria, Azotobacter functions independently around plant roots, making it suitable for a wide range of non-leguminous crops. Its biological activity supports nutrient availability, root development and healthy plant growth."
+    ],
+    "benefits": [
+      {
+        "t": "Supports biological nitrogen fixation"
+      },
+      {
+        "t": "Promotes root development and nutrient absorption"
+      },
+      {
+        "t": "Supports healthy vegetative growth"
+      },
+      {
+        "t": "Improves soil structure and microbial activity"
+      },
+      {
+        "t": "Supports soil moisture retention"
+      },
+      {
+        "t": "Helps plants cope with environmental stress"
+      }
+    ],
+    "sections": [
+      {
+        "h": "Technical Information",
+        "web": true,
+        "table": [
+          [
+            "Parameter",
+            "Details"
+          ],
+          [
+            "Product type",
+            "Microbial biofertilizer"
+          ],
+          [
+            "Active microorganism",
+            "Azotobacter"
+          ],
+          [
+            "Biological function",
+            "Nitrogen fixation"
+          ],
+          [
+            "Microbial association",
+            "Free-living soil bacteria"
+          ],
+          [
+            "Primary target",
+            "Root zone and soil fertility"
+          ]
+        ]
+      },
+      {
+        "h": "Suitable Crops",
+        "web": true,
+        "text": [
+          "Wheat, rice, maize and other suitable non-leguminous crops."
+        ]
+      },
+      {
+        "h": "Mechanism of Action",
+        "web": true,
+        "list": [
+          "Converts atmospheric nitrogen into biologically available nitrogen compounds through nitrogenase activity.",
+          "Azotobacter can produce natural growth-promoting substances, including auxins, gibberellins and cytokinins.",
+          "Supports soil aggregation through microbial polysaccharide production.",
+          "Contributes to organic matter decomposition and nutrient cycling."
+        ]
+      },
+      {
+        "h": "Agricultural Benefits",
+        "list": [
+          "Improved nitrogen availability.",
+          "Better root establishment and plant vigour.",
+          "Enhanced soil aeration and moisture retention.",
+          "Supports drought tolerance and sustainable nutrient management."
+        ]
+      }
+    ],
+    "dosageNote": "Refer to the approved product label or contact our technical team for crop-specific application recommendations.",
+    "dosageNotePdf": "Refer to the approved product label or consult the VRK Ecolife technical team."
+  },
+  "ecofix-n2": {
+    "type": "Biofertilizer",
+    "intro": "An endophytic nitrogen-fixing biofertilizer that supports plant nutrition and growth, particularly in sugarcane.",
+    "overview": [
+      "EcoFix N2 is an Acetobacter-based biofertilizer that establishes a beneficial association within plant tissues.",
+      "Its nitrogen-fixing activity supports plant nutrition, while naturally produced growth-promoting compounds encourage root development, water absorption and overall crop vigour."
+    ],
+    "benefits": [
+      {
+        "t": "Supports biological nitrogen fixation within plant tissues"
+      },
+      {
+        "t": "Promotes root proliferation"
+      },
+      {
+        "t": "Improves nutrient and water absorption"
+      },
+      {
+        "t": "Supports healthy crop establishment"
+      },
+      {
+        "t": "Particularly beneficial for sugarcane cultivation"
+      },
+      {
+        "t": "Complements conventional nutrient management"
+      }
+    ],
+    "sections": [
+      {
+        "h": "Technical Information",
+        "web": true,
+        "table": [
+          [
+            "Parameter",
+            "Details"
+          ],
+          [
+            "Product type",
+            "Nitrogen-fixing biofertilizer"
+          ],
+          [
+            "Microorganism",
+            "Acetobacter"
+          ],
+          [
+            "Reference organism",
+            "Acetobacter diazotrophicus"
+          ],
+          [
+            "Biological association",
+            "Endophytic"
+          ],
+          [
+            "Primary crop",
+            "Sugarcane"
+          ]
+        ]
+      },
+      {
+        "h": "Suitable Crops",
+        "web": true,
+        "text": [
+          "Primarily sugarcane; potential applications in coffee, tea and pineapple, subject to technical recommendations."
+        ]
+      },
+      {
+        "h": "Mechanism of Action",
+        "web": true,
+        "list": [
+          "Colonizes internal plant tissues, including roots, stems and leaves.",
+          "Utilizes sugars available within plant tissues to support microbial activity.",
+          "Converts atmospheric nitrogen into biologically available compounds.",
+          "Supports root development through indole-3-acetic acid (IAA) production.",
+          "Certain strains may contribute to phosphorus solubilization."
+        ]
+      },
+      {
+        "h": "Agricultural Benefits",
+        "list": [
+          "Supports natural nitrogen nutrition.",
+          "Encourages stronger root establishment.",
+          "Improves nutrient utilization.",
+          "Supports sugarcane growth and productivity."
+        ]
+      },
+      {
+        "h": "Application Methods",
+        "web": true,
+        "text": [
+          "Sugarcane planting-material treatment, subject to approved instructions."
+        ]
+      }
+    ],
+    "dosageNote": "Refer to the approved product label or contact our technical team for crop-specific application recommendations.",
+    "dosageNotePdf": "Refer to the approved product label or consult the VRK Ecolife technical team."
+  },
+  "ecofix-n": {
+    "type": "Biofertilizer",
+    "intro": "A symbiotic nitrogen-fixing biofertilizer that supports legume nutrition and improves soil fertility.",
+    "overview": [
+      "EcoFix N contains Rhizobium bacteria that establish a beneficial association with compatible leguminous crops.",
+      "These microorganisms support the formation of root nodules, where atmospheric nitrogen is converted into compounds that plants can utilize for growth and development."
+    ],
+    "benefits": [
+      {
+        "t": "Supports biological nitrogen fixation"
+      },
+      {
+        "t": "Encourages effective root nodulation"
+      },
+      {
+        "t": "Improves nitrogen availability in legumes"
+      },
+      {
+        "t": "Supports healthy plant development"
+      },
+      {
+        "t": "Contributes to long-term soil fertility"
+      },
+      {
+        "t": "Complements sustainable crop rotation"
+      }
+    ],
+    "sections": [
+      {
+        "h": "Technical Information",
+        "web": true,
+        "table": [
+          [
+            "Parameter",
+            "Details"
+          ],
+          [
+            "Product type",
+            "Symbiotic microbial biofertilizer"
+          ],
+          [
+            "Microorganism",
+            "Rhizobium"
+          ],
+          [
+            "Primary function",
+            "Biological nitrogen fixation"
+          ],
+          [
+            "Host plants",
+            "Compatible leguminous crops"
+          ],
+          [
+            "Biological activity",
+            "Root nodule formation"
+          ]
+        ]
+      },
+      {
+        "h": "Suitable Crops",
+        "web": true,
+        "text": [
+          "Peas, beans, soybean, lentils and other compatible legumes."
+        ]
+      },
+      {
+        "h": "Mechanism of Action",
+        "web": true,
+        "list": [
+          "Establishes a symbiotic relationship with compatible legume roots.",
+          "Stimulates the formation of specialized root nodules.",
+          "Converts atmospheric nitrogen into ammonia through biological nitrogen fixation.",
+          "Supports plant protein synthesis and nitrogen metabolism.",
+          "Receives carbohydrates from the host plant in return."
+        ]
+      },
+      {
+        "h": "Agricultural Benefits",
+        "list": [
+          "Natural nitrogen nutrition for legumes.",
+          "Supports vigorous crop development.",
+          "Contributes to nitrogen enrichment through crop residues.",
+          "Supports subsequent crops in crop rotation systems."
+        ]
+      },
+      {
+        "h": "Technical Precaution",
+        "web": true,
+        "warn": true,
+        "text": [
+          "Select the Rhizobium strain appropriate for the target legume crop."
+        ]
+      }
+    ],
+    "dosageNote": "Refer to the approved product label or contact our technical team for crop-specific application recommendations.",
+    "dosageNotePdf": "Refer to the approved product label or consult the VRK Ecolife technical team."
+  },
+  "ecozen-zn": {
+    "type": "Biofertilizer",
+    "intro": "A microbial biofertilizer that mobilizes unavailable soil zinc into forms that plants can absorb.",
+    "overview": [
+      "EcoZen Zn utilizes zinc-solubilizing bacteria to improve the availability of zinc naturally present in the soil.",
+      "These beneficial microorganisms release organic compounds that help dissolve insoluble zinc minerals, particularly in alkaline and calcareous soils, supporting plant metabolism and healthy root development."
+    ],
+    "benefits": [
+      {
+        "t": "Improves zinc bioavailability"
+      },
+      {
+        "t": "Helps address unavailable soil zinc"
+      },
+      {
+        "t": "Supports enzyme activity and protein synthesis"
+      },
+      {
+        "t": "Promotes root development"
+      },
+      {
+        "t": "Supports efficient nutrient absorption"
+      },
+      {
+        "t": "Contributes to sustainable soil fertility"
+      }
+    ],
+    "sections": [
+      {
+        "h": "Technical Information",
+        "web": true,
+        "table": [
+          [
+            "Parameter",
+            "Details"
+          ],
+          [
+            "Product type",
+            "Microbial biofertilizer"
+          ],
+          [
+            "Active component",
+            "Zinc-solubilizing bacteria"
+          ],
+          [
+            "Primary function",
+            "Zinc mobilization"
+          ],
+          [
+            "Target nutrient",
+            "Zinc (Zn)"
+          ],
+          [
+            "Biological activity",
+            "Rhizosphere nutrient solubilization"
+          ]
+        ]
+      },
+      {
+        "h": "Mechanism of Action",
+        "web": true,
+        "list": [
+          "Produces organic acids that help dissolve insoluble zinc compounds.",
+          "Supports localized pH reduction around microbial colonies.",
+          "Promotes zinc availability through chelation and solubilization.",
+          "Certain bacterial strains produce siderophores and growth-promoting substances."
+        ]
+      },
+      {
+        "h": "Agricultural Benefits",
+        "list": [
+          "Improved availability of soil-bound zinc.",
+          "Supports plant enzyme and hormone functions.",
+          "Better root development and nutrient uptake.",
+          "Potential contribution to crop zinc biofortification.",
+          "Supports healthy soil microbial activity."
+        ]
+      },
+      {
+        "h": "Technical Note",
+        "text": [
+          "Bacillus and Pseudomonas are examples of studied zinc-solubilizing genera."
+        ],
+        "note": "These are scientific examples, not confirmed EcoZen Zn strains."
+      }
+    ],
+    "dosageNote": "Refer to the approved product label or contact our technical team for crop-specific application recommendations.",
+    "dosageNotePdf": "Refer to the approved product label or consult the VRK Ecolife technical team."
+  },
+  "bhoomi-dhan-plus": {
+    "type": "Organic manure",
+    "intro": "An organic manure that enriches soil with organic matter and naturally occurring nutrients for sustained soil fertility.",
+    "overview": [
+      "Bhoomi Dhan is a decomposed organic manure developed from farm-derived organic materials. It is a solid fermented organic manure (FOM), produced through controlled microbial decomposition.",
+      "It supports long-term soil fertility by improving soil structure, aeration, moisture retention and microbial activity. Its gradual nutrient release helps create favourable conditions for healthy root development and sustainable crop production."
+    ],
+    "benefits": [
+      {
+        "t": "Enriches soil organic matter"
+      },
+      {
+        "t": "Improves soil structure and aeration"
+      },
+      {
+        "t": "Enhances water-holding capacity"
+      },
+      {
+        "t": "Supports beneficial microbial activity"
+      },
+      {
+        "t": "Provides gradual nutrient availability"
+      },
+      {
+        "t": "Helps reduce soil erosion"
+      },
+      {
+        "t": "Supports long-term soil fertility"
+      }
+    ],
+    "sections": [
+      {
+        "h": "Technical Information",
+        "web": true,
+        "table": [
+          [
+            "Parameter",
+            "Details"
+          ],
+          [
+            "Product type",
+            "Organic manure (solid fermented organic manure)"
+          ],
+          [
+            "Nutrient source",
+            "Decomposed organic materials"
+          ],
+          [
+            "Production principle",
+            "Controlled microbial fermentation"
+          ],
+          [
+            "Nutrient release",
+            "Gradual"
+          ],
+          [
+            "Primary function",
+            "Soil enrichment"
+          ],
+          [
+            "Application target",
+            "Agricultural soil"
+          ]
+        ]
+      },
+      {
+        "h": "Organic Material Sources Described in the Reference",
+        "list": [
+          "Animal manure.",
+          "Straw and plant residues.",
+          "Organic bedding materials.",
+          "Decomposed fodder residues."
+        ]
+      },
+      {
+        "h": "Fermentation Process",
+        "web": true,
+        "list": [
+          "Organic materials undergo controlled microbial decomposition.",
+          "Complex organic compounds are converted into simpler forms.",
+          "Temperature, moisture and fermentation conditions influence product quality.",
+          "Properly controlled processing can reduce unwanted pathogens and weed seeds."
+        ]
+      },
+      {
+        "h": "Mechanism of Action",
+        "web": true,
+        "list": [
+          "Microbial decomposition converts organic materials into stabilized organic matter.",
+          "Organic matter improves soil aggregation and moisture retention.",
+          "Gradual decomposition supports nutrient release and nutrient cycling.",
+          "Provides a favourable environment for beneficial soil microorganisms."
+        ]
+      },
+      {
+        "h": "Agricultural Benefits",
+        "list": [
+          "Improved drainage and aeration in heavy soils.",
+          "Better water retention in sandy soils.",
+          "Supports availability of nitrogen, phosphorus and potassium.",
+          "Improved soil fertility and root-zone conditions.",
+          "Supports integrated nutrient management.",
+          "Promotes recycling of agricultural organic materials."
+        ]
+      },
+      {
+        "h": "Application",
+        "web": true,
+        "text": [
+          "Soil incorporation according to crop and soil requirements."
+        ]
+      }
+    ],
+    "dosageNote": "Refer to the approved product label or contact our technical team for crop-specific application recommendations.",
+    "dosageNotePdf": "Refer to the approved product label or consult the VRK Ecolife technical team."
+  },
+  "green-gold": {
+    "type": "Bio-stimulant",
+    "intro": "A plant-derived amino acid biostimulant that supports nutrient absorption, crop growth and environmental stress tolerance.",
+    "overview": [
+      "Green Gold is a liquid plant-derived protein hydrolysate containing 10% amino acids.",
+      "Its naturally derived amino acids and small peptides support essential plant metabolic processes, nutrient utilization and root development. It helps maintain healthy crop growth under challenging environmental conditions."
+    ],
+    "benefits": [
+      {
+        "t": "Supports chlorophyll formation and photosynthesis"
+      },
+      {
+        "t": "Improves nutrient absorption and utilization"
+      },
+      {
+        "t": "Promotes root and shoot development"
+      },
+      {
+        "t": "Supports flowering and fruit setting"
+      },
+      {
+        "t": "Helps plants tolerate environmental stress"
+      },
+      {
+        "t": "Supports crop quality and productivity"
+      }
+    ],
+    "sections": [
+      {
+        "h": "Technical Information",
+        "web": true,
+        "table": [
+          [
+            "Parameter",
+            "Details"
+          ],
+          [
+            "Product type",
+            "Amino acid biostimulant"
+          ],
+          [
+            "Source",
+            "Plant-derived protein"
+          ],
+          [
+            "Amino acid concentration",
+            "10%"
+          ],
+          [
+            "Formulation",
+            "Liquid"
+          ],
+          [
+            "Active components",
+            "Amino acids and small peptides"
+          ]
+        ]
+      },
+      {
+        "h": "Mechanism of Action",
+        "web": true,
+        "list": [
+          "Protein hydrolysis produces smaller, biologically available amino acids and peptides.",
+          "Supports plant protein synthesis and metabolic activity.",
+          "Amino acids can assist micronutrient chelation and absorption.",
+          "Supports chlorophyll production and photosynthetic activity.",
+          "Certain amino acids contribute to cellular water balance during stress."
+        ]
+      },
+      {
+        "h": "Agricultural Benefits",
+        "list": [
+          "Improved vegetative growth and root development.",
+          "Supports tolerance to drought, salinity and temperature stress.",
+          "Improved nutrient-use efficiency.",
+          "Supports flowering, fruit development and crop quality."
+        ]
+      }
+    ],
+    "dosageNote": "Refer to the approved product label or contact our technical team for crop-specific application recommendations.",
+    "dosageNotePdf": "Refer to the approved product label or consult the VRK Ecolife technical team."
+  },
+  "ecozyme-crop-plus": {
+    "type": "Bio-stimulant",
+    "intro": "An Ascophyllum nodosum-based seaweed biostimulant that supports crop vigour, root growth and stress tolerance.",
+    "overview": [
+      "EcoZyme Crop+ is a liquid seaweed extract derived from the brown alga Ascophyllum nodosum.",
+      "Its naturally occurring bioactive compounds support plant physiological processes, nutrient uptake, root and shoot development, flowering and fruit setting. It helps crops maintain healthy growth under environmental stress."
+    ],
+    "benefits": [
+      {
+        "t": "Promotes root and shoot development"
+      },
+      {
+        "t": "Supports efficient nutrient absorption"
+      },
+      {
+        "t": "Enhances plant vigour"
+      },
+      {
+        "t": "Supports flowering and fruit setting"
+      },
+      {
+        "t": "Helps crops tolerate environmental stress"
+      },
+      {
+        "t": "Supports fruit quality and firmness"
+      },
+      {
+        "t": "Encourages healthy soil microbial activity"
+      }
+    ],
+    "sections": [
+      {
+        "h": "Technical Information",
+        "web": true,
+        "table": [
+          [
+            "Parameter",
+            "Details"
+          ],
+          [
+            "Product type",
+            "Seaweed-based biostimulant"
+          ],
+          [
+            "Biological source",
+            "Ascophyllum nodosum"
+          ],
+          [
+            "Seaweed extract",
+            "15%"
+          ],
+          [
+            "Formulation",
+            "Liquid"
+          ]
+        ]
+      },
+      {
+        "h": "Naturally Occurring Compounds Described in the Reference",
+        "list": [
+          "Amino acids.",
+          "Alginic acid and mannitol.",
+          "Naturally occurring growth-regulating compounds.",
+          "Vitamins and mineral nutrients.",
+          "Stress-related bioactive compounds."
+        ]
+      },
+      {
+        "h": "Mechanism of Action",
+        "web": true,
+        "list": [
+          "Stimulates natural plant physiological processes.",
+          "Supports root and shoot development.",
+          "Encourages nutrient uptake and utilization.",
+          "Supports cellular water regulation under stress."
+        ]
+      },
+      {
+        "h": "Agricultural Benefits",
+        "list": [
+          "Improved plant establishment and vigour.",
+          "Supports tolerance to drought, heat and salinity.",
+          "Supports reproductive development.",
+          "Contributes to fruit size, firmness and quality.",
+          "Supports soil biological activity."
+        ]
+      }
+    ],
+    "dosageNote": "Refer to the approved product label or contact our technical team for crop-specific application recommendations.",
+    "dosageNotePdf": "Refer to the approved product label or consult the VRK Ecolife technical team."
+  },
+  "ecozyme-dr": {
+    "type": "Bio-stimulant",
+    "intro": "A liquid humic acid biostimulant that supports soil conditioning, nutrient availability and root development.",
+    "overview": [
+      "EcoZyme Dr contains 6% humic acid in liquid form. It supports plant growth primarily by improving root-zone conditions, mineral nutrient availability and soil biological activity.",
+      "Its organic compounds help bind mineral nutrients and improve soil structure, supporting efficient water and nutrient absorption."
+    ],
+    "benefits": [
+      {
+        "t": "Improves nutrient availability"
+      },
+      {
+        "t": "Supports root development"
+      },
+      {
+        "t": "Enhances soil structure and aeration"
+      },
+      {
+        "t": "Supports soil moisture retention"
+      },
+      {
+        "t": "Encourages beneficial microbial activity"
+      },
+      {
+        "t": "Supports tolerance to drought and salinity"
+      }
+    ],
+    "sections": [
+      {
+        "h": "Technical Information",
+        "web": true,
+        "table": [
+          [
+            "Parameter",
+            "Details"
+          ],
+          [
+            "Product type",
+            "Humic acid biostimulant"
+          ],
+          [
+            "Humic acid concentration",
+            "6%"
+          ],
+          [
+            "Formulation",
+            "Liquid"
+          ],
+          [
+            "Primary function",
+            "Soil conditioning and nutrient availability"
+          ]
+        ]
+      },
+      {
+        "h": "Mechanism of Action",
+        "web": true,
+        "list": [
+          "Binds mineral ions such as iron, zinc and manganese.",
+          "Helps maintain nutrient availability in the root zone.",
+          "Supports soil particle aggregation.",
+          "Encourages root development and microbial activity.",
+          "Improves conditions for water and nutrient absorption."
+        ]
+      },
+      {
+        "h": "Agricultural Benefits",
+        "list": [
+          "Improved nutrient-use efficiency.",
+          "Stronger root development.",
+          "Improved soil aeration and moisture retention.",
+          "Supports crop performance under environmental stress.",
+          "Contributes to long-term soil fertility."
+        ]
+      },
+      {
+        "h": "Application Methods",
+        "web": true,
+        "list": [
+          "Drip irrigation.",
+          "Soil drenching.",
+          "Foliar application, where approved."
+        ]
+      }
+    ],
+    "dosageNote": "Refer to the approved product label or contact our technical team for crop-specific application recommendations.",
+    "dosageNotePdf": "Refer to the approved product label or consult the VRK Ecolife technical team."
+  },
+  "ecozyme-gr": {
+    "type": "Bio-stimulant",
+    "intro": "A granular humic acid biostimulant designed for gradual soil conditioning and sustained root-zone improvement.",
+    "overview": [
+      "EcoZyme Gr contains 1.5% humic acid in granular form. Its gradual release supports long-term soil fertility, nutrient availability and root development.",
+      "The granular formulation is suitable for direct soil application and supports improved soil structure, moisture retention and beneficial microbial activity."
+    ],
+    "benefits": [
+      {
+        "t": "Supports gradual humic acid availability"
+      },
+      {
+        "t": "Improves soil structure"
+      },
+      {
+        "t": "Supports nutrient retention and uptake"
+      },
+      {
+        "t": "Encourages root growth and branching"
+      },
+      {
+        "t": "Improves soil water-holding capacity"
+      },
+      {
+        "t": "Supports seedling establishment"
+      },
+      {
+        "t": "Promotes long-term soil fertility"
+      }
+    ],
+    "sections": [
+      {
+        "h": "Technical Information",
+        "web": true,
+        "table": [
+          [
+            "Parameter",
+            "Details"
+          ],
+          [
+            "Product type",
+            "Granular biostimulant"
+          ],
+          [
+            "Humic acid",
+            "1.5%"
+          ],
+          [
+            "Formulation",
+            "Granules"
+          ],
+          [
+            "Release characteristic",
+            "Gradual"
+          ],
+          [
+            "Application target",
+            "Soil and root zone"
+          ]
+        ]
+      },
+      {
+        "h": "Mechanism of Action",
+        "web": true,
+        "list": [
+          "Supports mineral nutrient chelation.",
+          "Encourages soil particle aggregation.",
+          "Supports soil cation exchange capacity.",
+          "Promotes beneficial microbial activity.",
+          "Gradually releases humic compounds into the soil."
+        ]
+      },
+      {
+        "h": "Agricultural Benefits",
+        "list": [
+          "Improved nutrient retention and utilization.",
+          "Enhanced root development.",
+          "Supports seed germination and establishment.",
+          "Improved soil moisture retention.",
+          "Supports tolerance to heat, drought and salinity."
+        ]
+      },
+      {
+        "h": "Application Methods",
+        "web": true,
+        "list": [
+          "Soil broadcasting.",
+          "Incorporation during soil preparation.",
+          "Band application near crop rows."
+        ]
+      }
+    ],
+    "dosageNote": "Refer to the approved product label or contact our technical team for crop-specific application recommendations.",
+    "dosageNotePdf": "Refer to the approved product label or consult the VRK Ecolife technical team."
+  },
+  "gujarat-grade-no-4": {
+    "type": "Micronutrient mixture",
+    "intro": "A multi-micronutrient formulation that supports balanced crop nutrition and helps address essential micronutrient deficiencies.",
+    "overview": [
+      "Ecofield Gujarat Grade No. 4 combines zinc, iron, manganese, copper and boron to support essential physiological functions in plants.",
+      "This micronutrient mixture helps address nutrient deficiencies associated with leaf yellowing, poor growth and poor reproductive development."
+    ],
+    "benefits": [
+      {
+        "t": "Supports correction of micronutrient deficiencies"
+      },
+      {
+        "t": "Promotes chlorophyll formation"
+      },
+      {
+        "t": "Supports enzyme activity"
+      },
+      {
+        "t": "Encourages healthy vegetative growth"
+      },
+      {
+        "t": "Supports flowering and fruit setting"
+      },
+      {
+        "t": "Improves balanced micronutrient nutrition"
+      }
+    ],
+    "sections": [
+      {
+        "h": "Nutrient Profile",
+        "web": true,
+        "table": [
+          [
+            "Nutrient",
+            "Symbol",
+            "Primary function"
+          ],
+          [
+            "Zinc",
+            "Zn",
+            "Enzyme activity and growth regulation"
+          ],
+          [
+            "Iron",
+            "Fe",
+            "Chlorophyll formation"
+          ],
+          [
+            "Manganese",
+            "Mn",
+            "Photosynthetic and enzyme activity"
+          ],
+          [
+            "Copper",
+            "Cu",
+            "Enzyme and structural functions"
+          ],
+          [
+            "Boron",
+            "B",
+            "Cell wall formation and reproductive growth"
+          ]
+        ],
+        "note": "Exact nutrient percentages are as stated on the approved product label."
+      },
+      {
+        "h": "Suitable Crops",
+        "web": true,
+        "text": [
+          "Fruits, vegetables, oilseeds, cotton and cereals."
+        ]
+      },
+      {
+        "h": "Mechanism of Action",
+        "web": true,
+        "list": [
+          "Supplies five essential micronutrients.",
+          "Supports chlorophyll formation and photosynthetic activity.",
+          "Encourages enzyme activation and plant metabolism.",
+          "Supports pollen development and fruit setting.",
+          "Helps maintain balanced micronutrient availability."
+        ]
+      },
+      {
+        "h": "Application Method",
+        "web": true,
+        "text": [
+          "Foliar application according to approved product instructions."
+        ]
+      }
+    ],
+    "dosageNote": "Refer to the approved product label or contact our technical team for crop-specific application recommendations.",
+    "dosageNotePdf": "Refer to the approved product label or consult the VRK Ecolife technical team."
+  },
+  "el-01": {
+    "type": "Specialty liquid fertilizer",
+    "intro": "A liquid calcium and phosphorus fertilizer that supports root development, flowering and fruit quality.",
+    "overview": [
+      "EL.01 Calcium Dihydrogen Phosphate provides two essential plant nutrients, calcium and phosphorus, in a water-soluble formulation.",
+      "Phosphorus supports energy transfer and root development, while calcium contributes to cell wall strength and healthy fruit development. The formulation is particularly useful during nutrient-demanding growth stages."
+    ],
+    "benefits": [
+      {
+        "t": "Supports strong root development"
+      },
+      {
+        "t": "Promotes flowering and fruit formation"
+      },
+      {
+        "t": "Strengthens plant cell walls"
+      },
+      {
+        "t": "Supports fruit firmness and quality"
+      },
+      {
+        "t": "Helps address calcium and phosphorus deficiencies"
+      },
+      {
+        "t": "Supports healthy crop development"
+      }
+    ],
+    "sections": [
+      {
+        "h": "Technical Information",
+        "web": true,
+        "table": [
+          [
+            "Parameter",
+            "Details"
+          ],
+          [
+            "Chemical name",
+            "Calcium dihydrogen phosphate"
+          ],
+          [
+            "Alternative name",
+            "Monocalcium phosphate"
+          ],
+          [
+            "Chemical formula",
+            "Ca(H₂PO₄)₂"
+          ],
+          [
+            "Primary nutrients",
+            "Calcium and phosphorus"
+          ],
+          [
+            "Formulation",
+            "Water-soluble liquid"
+          ]
+        ]
+      },
+      {
+        "h": "Nutrient Functions",
+        "web": true,
+        "table": [
+          [
+            "Nutrient",
+            "Function"
+          ],
+          [
+            "Phosphorus",
+            "Supports energy transfer, root development, flowering and seed formation."
+          ],
+          [
+            "Calcium",
+            "Supports cell wall integrity, tissue development and fruit firmness."
+          ]
+        ]
+      },
+      {
+        "h": "Agricultural Benefits",
+        "list": [
+          "Improved root establishment.",
+          "Supports reproductive growth.",
+          "Helps address calcium-related physiological disorders.",
+          "Supports fruit quality and storage characteristics."
+        ]
+      },
+      {
+        "h": "Application Methods and Growth Stages",
+        "web": true,
+        "list": [
+          "Application methods: foliar spray and drip irrigation.",
+          "Relevant growth stages: vegetative growth, bud initiation, flowering and fruit development."
+        ]
+      }
+    ],
+    "dosageNote": "Refer to the approved product label or contact our technical team for crop-specific application recommendations.",
+    "dosageNotePdf": "Refer to the approved product label or consult the VRK Ecolife technical team."
+  },
+  "el-03": {
+    "type": "Specialty liquid fertilizer",
+    "intro": "A liquid boron formulation that supports flowering, pollination, cell wall formation and fruit setting.",
+    "overview": [
+      "EL.03 Boron Ethanolamine provides boron in an ethanolamine-associated liquid formulation designed to support plant absorption.",
+      "Boron is essential for cell wall development, sugar transport and reproductive growth. The product helps address boron deficiency and supports healthy flowering and fruit development."
+    ],
+    "benefits": [
+      {
+        "t": "Helps correct boron deficiency"
+      },
+      {
+        "t": "Supports pollen development and pollination"
+      },
+      {
+        "t": "Promotes fruit and seed development"
+      },
+      {
+        "t": "Supports cell wall formation"
+      },
+      {
+        "t": "Encourages sugar and carbohydrate transport"
+      },
+      {
+        "t": "Supports healthy growing tissues"
+      }
+    ],
+    "sections": [
+      {
+        "h": "Technical Information",
+        "web": true,
+        "table": [
+          [
+            "Parameter",
+            "Details"
+          ],
+          [
+            "Product type",
+            "Micronutrient fertilizer"
+          ],
+          [
+            "Primary nutrient",
+            "Boron (B)"
+          ],
+          [
+            "Nutrient form",
+            "Boron ethanolamine"
+          ],
+          [
+            "Formulation",
+            "Liquid"
+          ]
+        ]
+      },
+      {
+        "h": "Physiological Functions",
+        "web": true,
+        "list": [
+          "Supports cell wall formation and stability.",
+          "Contributes to pollen tube development.",
+          "Supports carbohydrate transport to growing tissues.",
+          "Supports root cell membrane integrity.",
+          "Encourages healthy fruit and seed development."
+        ]
+      },
+      {
+        "h": "Deficiency Symptoms Addressed",
+        "list": [
+          "Distorted young leaves.",
+          "Poor fruit setting.",
+          "Hollow stems in susceptible crops.",
+          "Abnormal fruit development."
+        ]
+      },
+      {
+        "h": "Application Methods",
+        "web": true,
+        "text": [
+          "Foliar spray and fertigation."
+        ]
+      },
+      {
+        "h": "Precaution",
+        "web": true,
+        "warn": true,
+        "text": [
+          "Boron has a narrow margin between deficiency and toxicity. Avoid excessive application and follow approved instructions."
+        ]
+      }
+    ],
+    "dosageNote": "Refer to the approved product label or contact our technical team for crop-specific application recommendations.",
+    "dosageNotePdf": "Refer to the approved product label or consult the VRK Ecolife technical team."
+  },
+  "el-05": {
+    "type": "Specialty liquid fertilizer",
+    "intro": "A potassium-rich suspension fertilizer fortified with calcium, magnesium and boron to support reproductive growth and fruit quality.",
+    "overview": [
+      "EL.05 NK 6:0:18 is a phosphorus-free, potassium-rich fertilizer designed to support crops during nutrient-demanding growth stages.",
+      "Its combination of nitrogen, potassium, calcium, magnesium and boron supports photosynthesis, cell wall development, flowering, fruit setting and fruit quality."
+    ],
+    "benefits": [
+      {
+        "t": "Supports fruit size, colour and firmness"
+      },
+      {
+        "t": "Promotes flowering and fruit setting"
+      },
+      {
+        "t": "Supports chlorophyll formation"
+      },
+      {
+        "t": "Strengthens plant cell walls"
+      },
+      {
+        "t": "Supports balanced vegetative growth"
+      },
+      {
+        "t": "Helps plants cope with environmental stress"
+      }
+    ],
+    "sections": [
+      {
+        "h": "Declared Grade",
+        "web": true,
+        "table": [
+          [
+            "Nutrient",
+            "Declared grade"
+          ],
+          [
+            "Nitrogen (N)",
+            "6%"
+          ],
+          [
+            "Phosphorus (P₂O₅)",
+            "0%"
+          ],
+          [
+            "Potassium (K₂O)",
+            "18%"
+          ],
+          [
+            "Calcium (Ca)",
+            "Fortified"
+          ],
+          [
+            "Magnesium (Mg)",
+            "Fortified"
+          ],
+          [
+            "Boron (B)",
+            "Fortified"
+          ]
+        ],
+        "note": "Formulation: liquid suspension."
+      },
+      {
+        "h": "Nutrient Functions",
+        "web": true,
+        "table": [
+          [
+            "Nutrient",
+            "Function"
+          ],
+          [
+            "Nitrogen",
+            "Supports vegetative growth and amino acid formation."
+          ],
+          [
+            "Potassium",
+            "Supports water regulation and fruit quality."
+          ],
+          [
+            "Calcium",
+            "Contributes to cell wall strength."
+          ],
+          [
+            "Magnesium",
+            "Supports chlorophyll formation and photosynthesis."
+          ],
+          [
+            "Boron",
+            "Supports pollination, fruit setting and sugar transport."
+          ]
+        ]
+      },
+      {
+        "h": "Application Methods and Growth Stages",
+        "web": true,
+        "list": [
+          "Application methods: foliar spray and drip irrigation.",
+          "Relevant growth stages: active branching, pre-flowering and fruit setting."
+        ]
+      }
+    ],
+    "dosageNote": "Refer to the approved product label or contact our technical team for crop-specific application recommendations.",
+    "dosageNotePdf": "Refer to the approved product label or consult the VRK Ecolife technical team."
+  },
+  "el-07": {
+    "type": "Specialty liquid fertilizer",
+    "intro": "A calcium, magnesium and nitrogen suspension fertilizer that supports structural strength, photosynthesis and fruit quality.",
+    "overview": [
+      "EL.07 combines calcium nitrate with magnesium in a liquid suspension formulation.",
+      "Calcium supports cell wall integrity, magnesium contributes to chlorophyll formation, and nitrate nitrogen supports vegetative growth. Together, these nutrients help maintain balanced crop development and healthy fruit formation."
+    ],
+    "benefits": [
+      {
+        "t": "Supports calcium and magnesium nutrition"
+      },
+      {
+        "t": "Strengthens plant cell walls"
+      },
+      {
+        "t": "Promotes chlorophyll formation"
+      },
+      {
+        "t": "Supports healthy vegetative growth"
+      },
+      {
+        "t": "Encourages fruit setting"
+      },
+      {
+        "t": "Supports fruit firmness and quality"
+      },
+      {
+        "t": "Helps maintain plant vigour under stress"
+      }
+    ],
+    "sections": [
+      {
+        "h": "Technical Information",
+        "web": true,
+        "table": [
+          [
+            "Parameter",
+            "Details"
+          ],
+          [
+            "Product type",
+            "Specialty nutrient fertilizer"
+          ],
+          [
+            "Nitrogen source",
+            "Calcium nitrate"
+          ],
+          [
+            "Secondary nutrients",
+            "Calcium and magnesium"
+          ],
+          [
+            "Formulation",
+            "Liquid suspension"
+          ]
+        ],
+        "note": "Composition as per the approved VRK Ecolife product specification."
+      },
+      {
+        "h": "Nutrient Functions",
+        "web": true,
+        "table": [
+          [
+            "Nutrient",
+            "Function"
+          ],
+          [
+            "Calcium",
+            "Supports cell wall strength and tissue integrity."
+          ],
+          [
+            "Magnesium",
+            "Essential for chlorophyll and photosynthetic processes."
+          ],
+          [
+            "Nitrate nitrogen",
+            "Supports active vegetative development."
+          ]
+        ]
+      },
+      {
+        "h": "Agricultural Benefits",
+        "list": [
+          "Helps address calcium and magnesium deficiencies.",
+          "Supports healthy leaf development.",
+          "Helps address calcium-related fruit disorders.",
+          "Supports fruit firmness, appearance and storage quality.",
+          "Encourages healthy reproductive development."
+        ]
+      },
+      {
+        "h": "Application Methods",
+        "web": true,
+        "text": [
+          "Foliar spray and drip irrigation."
+        ]
+      }
+    ],
+    "dosageNote": "Refer to the approved product label or contact our technical team for crop-specific application recommendations.",
+    "dosageNotePdf": "Refer to the approved product label or consult the VRK Ecolife technical team."
+  },
+  "el-09": {
+    "type": "Specialty liquid fertilizer",
+    "intro": "A balanced liquid NPK fertilizer that supports overall crop growth, root development and reproductive performance.",
+    "overview": [
+      "EL.09 NPK 8:8:8 provides nitrogen, phosphorus and potassium in an equal 1:1:1 nutrient ratio.",
+      "This balanced formulation supports essential plant functions throughout vegetative growth, flowering and fruit development. Its liquid formulation enables convenient nutrient application."
+    ],
+    "benefits": [
+      {
+        "t": "Provides balanced primary nutrient nutrition"
+      },
+      {
+        "t": "Supports root and shoot development"
+      },
+      {
+        "t": "Promotes healthy vegetative growth"
+      },
+      {
+        "t": "Supports flowering and fruiting"
+      },
+      {
+        "t": "Helps maintain plant vigour"
+      },
+      {
+        "t": "Supports crop quality and productivity"
+      }
+    ],
+    "sections": [
+      {
+        "h": "Declared Grade",
+        "web": true,
+        "table": [
+          [
+            "Nutrient",
+            "Declared grade"
+          ],
+          [
+            "Nitrogen (N)",
+            "8%"
+          ],
+          [
+            "Phosphorus (P₂O₅)",
+            "8%"
+          ],
+          [
+            "Potassium (K₂O)",
+            "8%"
+          ],
+          [
+            "Nutrient ratio",
+            "1:1:1"
+          ],
+          [
+            "Formulation",
+            "Liquid"
+          ]
+        ]
+      },
+      {
+        "h": "Nutrient Functions",
+        "web": true,
+        "table": [
+          [
+            "Nutrient",
+            "Function"
+          ],
+          [
+            "Nitrogen",
+            "Supports leaf development and protein synthesis."
+          ],
+          [
+            "Phosphorus",
+            "Supports root growth and energy transfer."
+          ],
+          [
+            "Potassium",
+            "Supports water regulation and crop quality."
+          ]
+        ]
+      },
+      {
+        "h": "Agricultural Benefits",
+        "list": [
+          "Balanced nutrition throughout crop development.",
+          "Improved root and shoot establishment.",
+          "Supports reproductive growth.",
+          "Supports healthy crop productivity."
+        ]
+      },
+      {
+        "h": "Application Methods",
+        "web": true,
+        "list": [
+          "Foliar spray.",
+          "Drip irrigation.",
+          "Soil drenching."
+        ]
+      }
+    ],
+    "dosageNote": "Refer to the approved product label or contact our technical team for crop-specific application recommendations.",
+    "dosageNotePdf": "Refer to the approved product label or consult the VRK Ecolife technical team."
+  },
+  "el-11": {
+    "type": "Specialty liquid fertilizer",
+    "intro": "A multi-nutrient suspension fertilizer combining NPK with zinc and boron to support balanced growth and reproductive development.",
+    "overview": [
+      "EL.11 NPK 11:11:8 is a liquid suspension fertilizer fortified with zinc and boron.",
+      "Its balanced macronutrient profile supports root and vegetative growth, while the additional micronutrients contribute to enzyme activity, chlorophyll formation, pollination and fruit setting."
+    ],
+    "benefits": [
+      {
+        "t": "Supports balanced macronutrient nutrition"
+      },
+      {
+        "t": "Promotes root and shoot development"
+      },
+      {
+        "t": "Supports zinc and boron nutrition"
+      },
+      {
+        "t": "Encourages flowering and fruit setting"
+      },
+      {
+        "t": "Supports enzyme activity and plant metabolism"
+      },
+      {
+        "t": "Promotes healthy reproductive development"
+      }
+    ],
+    "sections": [
+      {
+        "h": "Declared Grade",
+        "web": true,
+        "table": [
+          [
+            "Nutrient",
+            "Declared grade"
+          ],
+          [
+            "Nitrogen (N)",
+            "11%"
+          ],
+          [
+            "Phosphorus (P₂O₅)",
+            "11%"
+          ],
+          [
+            "Potassium (K₂O)",
+            "8%"
+          ],
+          [
+            "Zinc (Zn)",
+            "Fortified"
+          ],
+          [
+            "Boron (B)",
+            "Fortified"
+          ],
+          [
+            "Formulation",
+            "Liquid suspension"
+          ]
+        ]
+      },
+      {
+        "h": "Nutrient Functions",
+        "web": true,
+        "table": [
+          [
+            "Nutrient",
+            "Function"
+          ],
+          [
+            "Nitrogen",
+            "Supports vegetative development."
+          ],
+          [
+            "Phosphorus",
+            "Supports energy transfer and flower formation."
+          ],
+          [
+            "Potassium",
+            "Supports plant water regulation and crop quality."
+          ],
+          [
+            "Zinc",
+            "Supports enzyme and growth-regulating functions."
+          ],
+          [
+            "Boron",
+            "Supports pollen tube growth, cell wall development and fruit setting."
+          ]
+        ]
+      },
+      {
+        "h": "Application Methods",
+        "web": true,
+        "text": [
+          "Foliar spray and fertigation."
+        ]
+      }
+    ],
+    "dosageNote": "Refer to the approved product label or contact our technical team for crop-specific application recommendations.",
+    "dosageNotePdf": "Refer to the approved product label or consult the VRK Ecolife technical team."
+  },
+  "el-13": {
+    "type": "Specialty liquid fertilizer",
+    "intro": "A water-soluble silicon formulation that supports plant structural strength and environmental stress tolerance.",
+    "overview": [
+      "EL.13 Ortho Silicic Acid provides silicon in a water-soluble formulation.",
+      "Silicon contributes to plant tissue strength and supports natural physiological responses to environmental stress. The formulation helps maintain stronger stems, healthier leaf structure and improved crop resilience."
+    ],
+    "benefits": [
+      {
+        "t": "Supports stem and leaf strength"
+      },
+      {
+        "t": "Helps reduce susceptibility to lodging"
+      },
+      {
+        "t": "Supports plant structural integrity"
+      },
+      {
+        "t": "Helps crops cope with drought and salinity"
+      },
+      {
+        "t": "Supports efficient light interception"
+      },
+      {
+        "t": "Encourages healthy crop development"
+      }
+    ],
+    "sections": [
+      {
+        "h": "Technical Information",
+        "web": true,
+        "table": [
+          [
+            "Parameter",
+            "Details"
+          ],
+          [
+            "Product type",
+            "Silicon-based specialty fertilizer"
+          ],
+          [
+            "Active form",
+            "Ortho silicic acid"
+          ],
+          [
+            "Chemical formula",
+            "H₄SiO₄"
+          ],
+          [
+            "Declared concentration",
+            "2.0% WSL"
+          ],
+          [
+            "Formulation",
+            "Water-soluble liquid"
+          ]
+        ]
+      },
+      {
+        "h": "Mechanism of Action",
+        "web": true,
+        "list": [
+          "Supplies silicon in a plant-available form.",
+          "Silicon deposition supports cell wall and tissue strength.",
+          "Supports physical plant structure.",
+          "Contributes to plant responses to environmental stress.",
+          "Supports upright leaf structure and light interception."
+        ]
+      },
+      {
+        "h": "Agricultural Benefits",
+        "list": [
+          "Stronger stems and leaves.",
+          "Supports resistance to lodging.",
+          "Supports drought and salinity tolerance.",
+          "Contributes to healthy crop development."
+        ]
+      },
+      {
+        "h": "Application and Compatibility",
+        "web": true,
+        "warn": true,
+        "list": [
+          "Application methods: foliar spray and drip irrigation.",
+          "Check compatibility before mixing with acidic products or concentrated micronutrients."
+        ]
+      }
+    ],
+    "dosageNote": "Refer to the approved product label or contact our technical team for crop-specific application recommendations.",
+    "dosageNotePdf": "Refer to the approved product label or consult the VRK Ecolife technical team."
+  },
+  "el-15": {
+    "type": "Specialty liquid fertilizer",
+    "intro": "A chloride-free liquid potassium and sulphur fertilizer that supports crop nutrition, fruit quality and stress tolerance.",
+    "overview": [
+      "EL.15 Potassium Thiosulphate provides potassium and sulphur in a highly soluble liquid formulation.",
+      "Potassium supports water regulation, enzyme activity and fruit development, while sulphur contributes to amino acid synthesis and efficient nitrogen utilization. The formulation supports balanced crop nutrition."
+    ],
+    "benefits": [
+      {
+        "t": "Supplies potassium and sulphur"
+      },
+      {
+        "t": "Supports fruit quality and development"
+      },
+      {
+        "t": "Promotes efficient nitrogen utilization"
+      },
+      {
+        "t": "Supports protein and amino acid synthesis"
+      },
+      {
+        "t": "Helps crops tolerate environmental stress"
+      },
+      {
+        "t": "Supports plant metabolic activity"
+      }
+    ],
+    "sections": [
+      {
+        "h": "Technical Information",
+        "web": true,
+        "table": [
+          [
+            "Parameter",
+            "Details"
+          ],
+          [
+            "Chemical name",
+            "Potassium thiosulphate"
+          ],
+          [
+            "Abbreviation",
+            "KTS"
+          ],
+          [
+            "Chemical formula",
+            "K₂S₂O₃"
+          ],
+          [
+            "Primary nutrients",
+            "Potassium and sulphur"
+          ],
+          [
+            "Formulation",
+            "Water-soluble liquid"
+          ],
+          [
+            "Characteristic",
+            "Chloride-free"
+          ]
+        ]
+      },
+      {
+        "h": "Potassium Functions",
+        "web": true,
+        "list": [
+          "Supports cellular water regulation.",
+          "Encourages enzyme activation.",
+          "Supports fruit size, colour and quality.",
+          "Contributes to environmental stress tolerance."
+        ]
+      },
+      {
+        "h": "Sulphur Functions",
+        "web": true,
+        "list": [
+          "Supports cysteine and methionine synthesis.",
+          "Contributes to protein formation.",
+          "Supports nitrogen metabolism and utilization."
+        ]
+      },
+      {
+        "h": "Application Methods",
+        "list": [
+          "Fertigation.",
+          "Foliar application where approved.",
+          "Soil band application."
+        ]
+      },
+      {
+        "h": "Precautions",
+        "web": true,
+        "warn": true,
+        "list": [
+          "Avoid mixing with strong acids.",
+          "Check compatibility with calcium-containing fertilizers.",
+          "Excessive foliar concentrations may cause leaf injury.",
+          "Follow approved crop-specific application instructions."
+        ]
+      }
+    ],
+    "dosageNote": "Refer to the approved product label or contact our technical team for crop-specific application recommendations.",
+    "dosageNotePdf": "Refer to the approved product label or consult the VRK Ecolife technical team."
+  },
+  "el-17": {
+    "type": "Specialty liquid fertilizer",
+    "intro": "A concentrated zinc suspension fertilizer designed to support zinc nutrition, plant metabolism and healthy crop development.",
+    "overview": [
+      "EL.17 Zinc Oxide Suspension Concentrate contains 39.5% zinc in a liquid suspension formulation.",
+      "It supports the correction of zinc deficiency and provides an essential micronutrient involved in enzyme activation, protein synthesis and plant growth regulation."
+    ],
+    "benefits": [
+      {
+        "t": "Helps correct zinc deficiency"
+      },
+      {
+        "t": "Supports enzyme activity"
+      },
+      {
+        "t": "Encourages chlorophyll formation"
+      },
+      {
+        "t": "Supports root and shoot development"
+      },
+      {
+        "t": "Promotes healthy vegetative growth"
+      },
+      {
+        "t": "Supports flowering and fruit development"
+      },
+      {
+        "t": "Helps maintain plant vigour under stress"
+      }
+    ],
+    "sections": [
+      {
+        "h": "Technical Information",
+        "web": true,
+        "table": [
+          [
+            "Parameter",
+            "Details"
+          ],
+          [
+            "Product type",
+            "Concentrated micronutrient fertilizer"
+          ],
+          [
+            "Chemical form",
+            "Zinc oxide (ZnO)"
+          ],
+          [
+            "Zinc concentration",
+            "39.5% by weight"
+          ],
+          [
+            "Formulation",
+            "Suspension concentrate (SC)"
+          ],
+          [
+            "Primary function",
+            "Zinc nutrition"
+          ]
+        ]
+      },
+      {
+        "h": "Mechanism of Action",
+        "web": true,
+        "list": [
+          "Supplies zinc through a finely dispersed suspension.",
+          "Supports enzyme activation and protein synthesis.",
+          "Contributes to natural plant growth regulation.",
+          "Supports chlorophyll formation and metabolic activity."
+        ]
+      },
+      {
+        "h": "Deficiency Symptoms Addressed",
+        "list": [
+          "Interveinal chlorosis.",
+          "Stunted plant development.",
+          "Poor shoot growth.",
+          "Reduced crop vigour associated with zinc deficiency."
+        ]
+      },
+      {
+        "h": "Application, Growth Stages and Compatibility",
+        "web": true,
+        "warn": true,
+        "list": [
+          "Application methods: foliar spray and drip irrigation, subject to approved instructions.",
+          "Relevant growth stages: early vegetative development, pre-flowering and fruit development.",
+          "Perform a compatibility test before mixing with other agricultural inputs."
+        ]
+      }
+    ],
+    "dosageNote": "Refer to the approved product label or contact our technical team for crop-specific application recommendations.",
+    "dosageNotePdf": "Refer to the approved product label or consult the VRK Ecolife technical team."
+  },
+  "hexamix-gujarat-soil-grade-no-5": {
+    "type": "Multi-micronutrient fertilizer",
+    "intro": "A balanced soil-applied micronutrient mixture designed to address multiple nutrient deficiencies and support healthy crop development in Gujarat.",
+    "overview": [
+      "HexaMix Gujarat Soil Grade No. 5 combines five essential micronutrients: zinc, iron, manganese, copper and boron.",
+      "The formulation supports balanced micronutrient availability in the root zone, helping plants maintain healthy metabolic activity, chlorophyll formation, enzyme function and reproductive development.",
+      "It is designed for soil application and complements existing crop nutrition programmes by addressing multiple micronutrient requirements simultaneously."
+    ],
+    "benefits": [
+      {
+        "t": "Helps prevent and correct multiple micronutrient deficiencies"
+      },
+      {
+        "t": "Supports chlorophyll formation and photosynthesis"
+      },
+      {
+        "t": "Promotes enzyme activation and plant metabolism"
+      },
+      {
+        "t": "Supports healthy vegetative development"
+      },
+      {
+        "t": "Encourages flowering, pollination and fruit setting"
+      },
+      {
+        "t": "Supports efficient utilization of primary nutrients"
+      },
+      {
+        "t": "Helps address nutrient-related leaf yellowing and stunted growth"
+      }
+    ],
+    "sections": [
+      {
+        "h": "Technical Information",
+        "web": true,
+        "table": [
+          [
+            "Parameter",
+            "Details"
+          ],
+          [
+            "Product name",
+            "HexaMix"
+          ],
+          [
+            "Regional grade",
+            "Gujarat Soil Grade No. 5"
+          ],
+          [
+            "Product category",
+            "Multi-micronutrient fertilizer"
+          ],
+          [
+            "Nutrients",
+            "Zn, Fe, Mn, Cu and B"
+          ],
+          [
+            "Application target",
+            "Soil and root zone"
+          ],
+          [
+            "Primary function",
+            "Micronutrient deficiency correction"
+          ]
+        ],
+        "note": "Exact nutrient percentages are as stated on the approved product label."
+      },
+      {
+        "h": "Nutrient Functions",
+        "web": true,
+        "table": [
+          [
+            "Nutrient",
+            "Physiological function"
+          ],
+          [
+            "Zinc (Zn)",
+            "Supports enzyme activation and growth hormone synthesis."
+          ],
+          [
+            "Iron (Fe)",
+            "Supports chlorophyll synthesis and photosynthetic activity."
+          ],
+          [
+            "Manganese (Mn)",
+            "Supports photosynthesis and essential enzyme reactions."
+          ],
+          [
+            "Copper (Cu)",
+            "Supports plant metabolic and enzyme functions."
+          ],
+          [
+            "Boron (B)",
+            "Supports cell wall formation, pollen development and fruit setting."
+          ]
+        ]
+      },
+      {
+        "h": "Suitable Crops and Application Methods",
+        "web": true,
+        "list": [
+          "Suitable crops: field crops, vegetables and horticultural crops.",
+          "Soil broadcasting and incorporation.",
+          "Basal application.",
+          "Fertigation where formulation compatibility is confirmed."
+        ]
+      },
+      {
+        "h": "Mode of Action",
+        "list": [
+          "Supplies multiple essential micronutrients to the root zone.",
+          "Supports nutrient absorption through plant roots.",
+          "Helps maintain essential physiological and metabolic functions.",
+          "Complements balanced NPK fertilization."
+        ]
+      },
+      {
+        "h": "Deficiency Symptoms Addressed",
+        "list": [
+          "Yellowing of leaves.",
+          "Stunted plant growth.",
+          "Poor reproductive development.",
+          "Reduced fruit development.",
+          "Nutrient-related loss of plant vigour."
+        ]
+      },
+      {
+        "h": "Agricultural Applications",
+        "list": [
+          "Field crop nutrition.",
+          "Vegetable cultivation.",
+          "Horticultural crop nutrition.",
+          "Basal micronutrient application.",
+          "Soil nutrient deficiency management."
+        ]
+      }
+    ],
+    "dosageNote": "Refer to the approved product label or contact our technical team for crop-specific application recommendations.",
+    "dosageNotePdf": "Refer to the approved product label or contact the VRK Ecolife technical team."
+  },
+  "hexamix-maharashtra-soil-grade-no-1": {
+    "type": "Multi-micronutrient fertilizer",
+    "intro": "A six-micronutrient soil fertilizer supporting balanced crop nutrition, root-zone nutrient availability and healthy plant development.",
+    "overview": [
+      "HexaMix Maharashtra Soil Grade No. 1 combines zinc, iron, manganese, copper, boron and molybdenum in a soil-applied micronutrient formulation.",
+      "It is designed to address common micronutrient deficiencies in agricultural soils, particularly deficiencies associated with zinc, iron and boron.",
+      "Its balanced nutrient profile supports photosynthesis, enzyme activity, nitrogen metabolism, flowering and healthy crop development."
+    ],
+    "benefits": [
+      {
+        "t": "Supplies six essential micronutrients"
+      },
+      {
+        "t": "Helps correct soil micronutrient deficiencies"
+      },
+      {
+        "t": "Supports chlorophyll formation"
+      },
+      {
+        "t": "Promotes essential enzyme activity"
+      },
+      {
+        "t": "Supports nitrogen metabolism"
+      },
+      {
+        "t": "Encourages flowering and fruit development"
+      },
+      {
+        "t": "Supports sustained root-zone nutrition"
+      },
+      {
+        "t": "Complements balanced fertilizer programmes"
+      }
+    ],
+    "sections": [
+      {
+        "h": "Technical Information",
+        "web": true,
+        "table": [
+          [
+            "Parameter",
+            "Details"
+          ],
+          [
+            "Product name",
+            "HexaMix"
+          ],
+          [
+            "Regional grade",
+            "Maharashtra Soil Grade No. 1"
+          ],
+          [
+            "Product type",
+            "Multi-micronutrient fertilizer"
+          ],
+          [
+            "Nutrient profile",
+            "Zn, Fe, Mn, Cu, B and Mo"
+          ],
+          [
+            "Application",
+            "Soil application"
+          ],
+          [
+            "Physical form",
+            "As stated on the approved product label"
+          ]
+        ],
+        "note": "Exact nutrient percentages are as stated on the approved product label."
+      },
+      {
+        "h": "Detailed Nutrient Functions",
+        "web": true,
+        "table": [
+          [
+            "Nutrient",
+            "Agricultural importance"
+          ],
+          [
+            "Zinc",
+            "Enzyme activity and plant growth regulation"
+          ],
+          [
+            "Iron",
+            "Chlorophyll synthesis and photosynthesis"
+          ],
+          [
+            "Manganese",
+            "Photosynthetic reactions and metabolism"
+          ],
+          [
+            "Copper",
+            "Essential enzyme functions"
+          ],
+          [
+            "Boron",
+            "Cell wall formation and reproductive development"
+          ],
+          [
+            "Molybdenum",
+            "Nitrogen metabolism and biological nitrogen fixation"
+          ]
+        ]
+      },
+      {
+        "h": "Mode of Action",
+        "list": [
+          "Supplies essential trace nutrients to the root zone.",
+          "Supports balanced micronutrient absorption.",
+          "Encourages efficient plant metabolic activity.",
+          "Helps maintain nutrient availability during crop development.",
+          "Complements primary and secondary nutrient fertilization."
+        ]
+      },
+      {
+        "h": "Agricultural Benefits",
+        "list": [
+          "Supports healthy leaf development.",
+          "Helps address multiple nutrient deficiencies.",
+          "Encourages healthy reproductive growth.",
+          "Supports plant vigour and crop quality.",
+          "Contributes to balanced soil nutrient management."
+        ]
+      },
+      {
+        "h": "Application Methods and Timing",
+        "web": true,
+        "list": [
+          "Soil application before sowing.",
+          "Application during sowing.",
+          "Basal application for perennial crops.",
+          "Incorporation into agricultural soil according to approved recommendations."
+        ]
+      }
+    ],
+    "dosageNote": "Refer to the approved product label or contact our technical team for crop-specific application recommendations.",
+    "dosageNotePdf": "Follow the approved product label or consult the VRK Ecolife technical team."
+  },
+  "hexamix-madhya-pradesh-soil-grade": {
+    "type": "Multi-micronutrient fertilizer",
+    "intro": "A soil-applied micronutrient mixture supporting balanced plant nutrition and correction of essential micronutrient deficiencies.",
+    "overview": [
+      "HexaMix Madhya Pradesh Soil Grade is a multi-micronutrient formulation designed for soil nutrient management.",
+      "The reference formulation includes zinc, iron, manganese, copper and boron, which support essential physiological processes such as photosynthesis, enzyme activation, plant growth regulation and reproductive development.",
+      "The formulation is intended to complement balanced fertilizer programmes and improve micronutrient availability in agricultural soils."
+    ],
+    "benefits": [
+      {
+        "t": "Supports balanced micronutrient nutrition"
+      },
+      {
+        "t": "Helps address zinc and iron deficiencies"
+      },
+      {
+        "t": "Promotes healthy leaf development"
+      },
+      {
+        "t": "Supports enzyme activity"
+      },
+      {
+        "t": "Encourages flowering and fruit formation"
+      },
+      {
+        "t": "Supports healthy plant metabolism"
+      },
+      {
+        "t": "Complements soil fertility management"
+      }
+    ],
+    "sections": [
+      {
+        "h": "Technical Information",
+        "web": true,
+        "table": [
+          [
+            "Parameter",
+            "Details"
+          ],
+          [
+            "Product name",
+            "HexaMix"
+          ],
+          [
+            "Regional formulation",
+            "Madhya Pradesh"
+          ],
+          [
+            "Product category",
+            "Multi-micronutrient fertilizer"
+          ],
+          [
+            "Reference nutrients",
+            "Zn, Fe, Mn, Cu and B"
+          ],
+          [
+            "Application target",
+            "Soil"
+          ],
+          [
+            "Primary function",
+            "Micronutrient nutrition"
+          ]
+        ],
+        "note": "Exact nutrient percentages are as stated on the approved product label."
+      },
+      {
+        "h": "Nutrient Functions",
+        "web": true,
+        "table": [
+          [
+            "Nutrient",
+            "Function"
+          ],
+          [
+            "Zinc",
+            "Supports enzyme activation and normal plant growth."
+          ],
+          [
+            "Iron",
+            "Supports chlorophyll synthesis and photosynthetic processes."
+          ],
+          [
+            "Manganese",
+            "Supports photosynthesis and metabolic activity."
+          ],
+          [
+            "Copper",
+            "Supports essential enzyme reactions."
+          ],
+          [
+            "Boron",
+            "Supports cell wall development and reproductive growth."
+          ]
+        ]
+      },
+      {
+        "h": "Agricultural Importance",
+        "list": [
+          "Helps address multiple micronutrient deficiencies.",
+          "Supports balanced crop development.",
+          "Contributes to healthy leaf colour and plant vigour.",
+          "Supports flowering and reproductive development.",
+          "Complements primary nutrient fertilization."
+        ]
+      },
+      {
+        "h": "Application Method",
+        "web": true,
+        "text": [
+          "Soil application according to the approved product label."
+        ]
+      }
+    ],
+    "dosageNote": "Refer to the approved product label or contact our technical team for crop-specific application recommendations.",
+    "dosageNotePdf": "Contact the VRK Ecolife technical team for crop-specific application recommendations."
+  },
+  "sixpack-gujarat-grade-no-3": {
+    "type": "Foliar micronutrient mixture",
+    "intro": "A zinc-focused foliar micronutrient mixture designed to address nutrient deficiencies and support healthy crop growth.",
+    "overview": [
+      "SixPack Gujarat Foliar Spray Grade No. 3 combines zinc, iron, manganese, copper and boron in a foliar nutrition formulation.",
+      "Its zinc-focused nutrient profile supports enzyme activation, growth regulation and healthy plant development. Iron and manganese contribute to photosynthesis, while boron supports flowering, pollination and fruit setting.",
+      "Foliar application delivers nutrients directly to plant leaves, supporting timely micronutrient supplementation during important crop growth stages."
+    ],
+    "benefits": [
+      {
+        "t": "Helps correct zinc deficiency"
+      },
+      {
+        "t": "Supports rapid foliar micronutrient supplementation"
+      },
+      {
+        "t": "Promotes chlorophyll formation"
+      },
+      {
+        "t": "Supports enzyme activity and growth regulation"
+      },
+      {
+        "t": "Encourages flowering and pollination"
+      },
+      {
+        "t": "Supports fruit setting and development"
+      },
+      {
+        "t": "Helps maintain healthy plant vigour"
+      }
+    ],
+    "sections": [
+      {
+        "h": "Technical Information",
+        "web": true,
+        "table": [
+          [
+            "Parameter",
+            "Details"
+          ],
+          [
+            "Product name",
+            "SixPack"
+          ],
+          [
+            "Regional grade",
+            "Gujarat Grade No. 3"
+          ],
+          [
+            "Product type",
+            "Foliar micronutrient mixture"
+          ],
+          [
+            "Nutrients",
+            "Zn, Fe, Mn, Cu and B"
+          ],
+          [
+            "Nutrient emphasis",
+            "Zinc"
+          ],
+          [
+            "Application method",
+            "Foliar spray"
+          ]
+        ],
+        "note": "Exact nutrient percentages are as stated on the approved product label."
+      },
+      {
+        "h": "Nutrient Functions",
+        "web": true,
+        "table": [
+          [
+            "Nutrient",
+            "Primary role"
+          ],
+          [
+            "Zinc",
+            "Enzyme activation and growth hormone synthesis"
+          ],
+          [
+            "Iron",
+            "Chlorophyll synthesis"
+          ],
+          [
+            "Manganese",
+            "Photosynthesis and enzyme function"
+          ],
+          [
+            "Copper",
+            "Essential metabolic reactions"
+          ],
+          [
+            "Boron",
+            "Pollination, flowering and fruit setting"
+          ]
+        ]
+      },
+      {
+        "h": "Mode of Action",
+        "list": [
+          "Supplies micronutrients directly to plant leaves.",
+          "Supports nutrient absorption through leaf surfaces.",
+          "Helps address micronutrient limitations during active growth.",
+          "Supports physiological and reproductive functions."
+        ]
+      },
+      {
+        "h": "Agricultural Benefits",
+        "list": [
+          "Supports healthy green foliage.",
+          "Helps address zinc-related growth disorders.",
+          "Encourages balanced vegetative growth.",
+          "Supports flowering and fruit formation.",
+          "Complements soil-applied fertilizers."
+        ]
+      },
+      {
+        "h": "Relevant Application Stages",
+        "web": true,
+        "list": [
+          "Active vegetative growth.",
+          "Pre-flowering stage.",
+          "Other crop-specific stages according to approved instructions."
+        ]
+      }
+    ],
+    "dosageNote": "Refer to the approved product label or contact our technical team for crop-specific application recommendations.",
+    "dosageNotePdf": "Follow the approved product label or consult the VRK Ecolife technical team."
+  },
+  "sixpack-madhya-pradesh-grade-no-1": {
+    "type": "Foliar micronutrient fertilizer",
+    "intro": "A balanced six-micronutrient foliar fertilizer supporting plant metabolism, healthy growth and reproductive development.",
+    "overview": [
+      "SixPack Madhya Pradesh Foliar Spray Grade No. 1 combines zinc, iron, manganese, copper, boron and molybdenum to address multiple micronutrient requirements.",
+      "The formulation is designed for foliar application, allowing nutrients to be supplied directly to plant leaves.",
+      "Its balanced micronutrient profile supports chlorophyll formation, enzyme activation, nitrogen metabolism, flowering and fruit development."
+    ],
+    "benefits": [
+      {
+        "t": "Supplies six essential micronutrients"
+      },
+      {
+        "t": "Helps correct multiple micronutrient deficiencies"
+      },
+      {
+        "t": "Supports direct foliar nutrient absorption"
+      },
+      {
+        "t": "Promotes healthy leaf development"
+      },
+      {
+        "t": "Supports essential metabolic processes"
+      },
+      {
+        "t": "Encourages flowering and fruit setting"
+      },
+      {
+        "t": "Complements soil-based crop nutrition"
+      }
+    ],
+    "sections": [
+      {
+        "h": "Technical Information",
+        "web": true,
+        "table": [
+          [
+            "Parameter",
+            "Details"
+          ],
+          [
+            "Product name",
+            "SixPack"
+          ],
+          [
+            "Regional grade",
+            "Madhya Pradesh Grade No. 1"
+          ],
+          [
+            "Product category",
+            "Foliar micronutrient fertilizer"
+          ],
+          [
+            "Nutrients",
+            "Zn, Fe, Mn, Cu, B and Mo"
+          ],
+          [
+            "Application",
+            "Foliar spray"
+          ],
+          [
+            "Primary function",
+            "Micronutrient supplementation"
+          ]
+        ],
+        "note": "Exact nutrient percentages are as stated on the approved product label."
+      },
+      {
+        "h": "Nutrient Profile and Functions",
+        "web": true,
+        "table": [
+          [
+            "Nutrient",
+            "Physiological importance"
+          ],
+          [
+            "Zinc",
+            "Supports plant growth regulation and enzymes."
+          ],
+          [
+            "Iron",
+            "Supports chlorophyll formation."
+          ],
+          [
+            "Manganese",
+            "Supports photosynthesis and metabolic reactions."
+          ],
+          [
+            "Copper",
+            "Supports essential enzyme activity."
+          ],
+          [
+            "Boron",
+            "Supports reproductive development."
+          ],
+          [
+            "Molybdenum",
+            "Supports nitrate metabolism and nitrogen utilization."
+          ]
+        ]
+      },
+      {
+        "h": "Mode of Action",
+        "list": [
+          "Micronutrients are applied directly to foliage.",
+          "Leaf absorption supports supplementary nutrient availability.",
+          "Essential micronutrients contribute to plant enzyme systems.",
+          "Balanced nutrition supports vegetative and reproductive development."
+        ]
+      },
+      {
+        "h": "Agricultural Benefits",
+        "list": [
+          "Supports correction of multiple micronutrient deficiencies.",
+          "Encourages healthy plant growth.",
+          "Supports flowering and fruit development.",
+          "Contributes to crop quality.",
+          "Complements integrated crop nutrition programmes."
+        ]
+      },
+      {
+        "h": "Application Method",
+        "web": true,
+        "text": [
+          "Prepare and apply a foliar spray according to the approved product instructions."
+        ]
+      }
+    ],
+    "dosageNote": "Refer to the approved product label or contact our technical team for crop-specific application recommendations.",
+    "dosageNotePdf": "Refer to the approved product label or consult the VRK Ecolife technical team."
+  },
+  "sixpack-maharashtra-grade-no-2": {
+    "type": "Multi-micronutrient foliar fertilizer",
+    "intro": "A six-element foliar micronutrient formulation supporting balanced crop nutrition, photosynthesis and reproductive growth.",
+    "overview": [
+      "SixPack Maharashtra Foliar Spray Grade No. 2 supplies zinc, iron, manganese, copper, boron and molybdenum through foliar application.",
+      "The formulation is designed to address common micronutrient deficiencies in crops grown in Maharashtra. Its combination of essential trace nutrients supports chlorophyll synthesis, enzyme activity, nitrogen metabolism and reproductive development.",
+      "It complements conventional fertilizer programmes by supplying micronutrients directly to plant foliage."
+    ],
+    "benefits": [
+      {
+        "t": "Supports balanced micronutrient supplementation"
+      },
+      {
+        "t": "Helps correct multiple nutrient deficiencies"
+      },
+      {
+        "t": "Encourages healthy green foliage"
+      },
+      {
+        "t": "Supports photosynthetic activity"
+      },
+      {
+        "t": "Promotes enzyme activation"
+      },
+      {
+        "t": "Supports flowering and fruit setting"
+      },
+      {
+        "t": "Contributes to healthy crop development and quality"
+      }
+    ],
+    "sections": [
+      {
+        "h": "Technical Information",
+        "web": true,
+        "table": [
+          [
+            "Parameter",
+            "Details"
+          ],
+          [
+            "Product name",
+            "SixPack"
+          ],
+          [
+            "Regional grade",
+            "Maharashtra Grade No. 2"
+          ],
+          [
+            "Product type",
+            "Multi-micronutrient foliar fertilizer"
+          ],
+          [
+            "Nutrients",
+            "Zn, Fe, Mn, Cu, B and Mo"
+          ],
+          [
+            "Application method",
+            "Foliar spray"
+          ],
+          [
+            "Physical formulation",
+            "As stated on the approved product label"
+          ]
+        ],
+        "note": "Exact nutrient percentages are as stated on the approved product label."
+      },
+      {
+        "h": "Detailed Nutrient Functions",
+        "web": true,
+        "table": [
+          [
+            "Nutrient",
+            "Function"
+          ],
+          [
+            "Zinc",
+            "Supports enzyme activation and plant growth regulation."
+          ],
+          [
+            "Iron",
+            "Contributes to chlorophyll synthesis and photosynthesis."
+          ],
+          [
+            "Manganese",
+            "Supports photosynthetic reactions and enzyme activity."
+          ],
+          [
+            "Copper",
+            "Contributes to essential metabolic processes."
+          ],
+          [
+            "Boron",
+            "Supports cell wall formation, flowering and fruit setting."
+          ],
+          [
+            "Molybdenum",
+            "Supports nitrogen assimilation and metabolism."
+          ]
+        ]
+      },
+      {
+        "h": "Mode of Action",
+        "list": [
+          "Delivers micronutrients directly to plant foliage.",
+          "Supports absorption through leaf surfaces.",
+          "Helps maintain essential nutrient-dependent physiological functions.",
+          "Complements root-based nutrient absorption."
+        ]
+      },
+      {
+        "h": "Agricultural Importance",
+        "list": [
+          "Supports balanced crop nutrition.",
+          "Helps address nutrient-related leaf discoloration.",
+          "Supports vegetative and reproductive development.",
+          "Encourages healthy plant vigour.",
+          "Contributes to crop quality."
+        ]
+      },
+      {
+        "h": "Application Guidance",
+        "web": true,
+        "text": [
+          "Use as a foliar spray according to the approved crop-specific application programme."
+        ]
+      }
+    ],
+    "dosageNote": "Refer to the approved product label or contact our technical team for crop-specific application recommendations.",
+    "dosageNotePdf": "Refer to the approved product label or consult the VRK Ecolife technical team."
+  },
+  "mgsb-mnsb": {
+    "type": "Biofertilizer",
+    "intro": "A combined microbial biofertilizer that helps mobilize unavailable soil magnesium and manganese into forms plants can absorb.",
+    "overview": [
+      "This formulation combines Magnesium Solubilizing Bacteria (MgSB) and Manganese Solubilizing Bacteria (MnSB), two groups of beneficial microorganisms that work on different nutrients in the root zone.",
+      "Magnesium Solubilizing Bacteria produce organic acids that help dissolve magnesium-bearing minerals such as dolomite, talc and silicates, releasing plant-available Mg²⁺. Magnesium is a central component of chlorophyll and supports photosynthesis, carbohydrate metabolism and protein synthesis.",
+      "Manganese Solubilizing Bacteria convert insoluble, oxidized manganese compounds into plant-available Mn²⁺ through biological reduction, organic acid production and localized acidification. Manganese supports photosynthesis, enzyme activation and the plant's natural response to oxidative stress."
+    ],
+    "benefits": [
+      {
+        "t": "Improves soil magnesium and manganese availability"
+      },
+      {
+        "t": "Supports chlorophyll formation and efficient photosynthesis"
+      },
+      {
+        "t": "Promotes essential enzyme activation"
+      },
+      {
+        "t": "Supports carbohydrate metabolism and protein synthesis"
+      },
+      {
+        "t": "Helps address manganese deficiency and nutrient-related chlorosis"
+      },
+      {
+        "t": "Supports healthy leaf development"
+      },
+      {
+        "t": "Supports natural plant stress responses"
+      },
+      {
+        "t": "Contributes to efficient nutrient utilization"
+      }
+    ],
+    "sections": [
+      {
+        "h": "Technical Information",
+        "web": true,
+        "table": [
+          [
+            "Parameter",
+            "MgSB",
+            "MnSB"
+          ],
+          [
+            "Microbial group",
+            "Magnesium Solubilizing Bacteria",
+            "Manganese Solubilizing Bacteria"
+          ],
+          [
+            "Target nutrient",
+            "Magnesium (Mg)",
+            "Manganese (Mn)"
+          ],
+          [
+            "Plant-available form",
+            "Mg²⁺",
+            "Mn²⁺"
+          ],
+          [
+            "Primary mechanism",
+            "Organic acid-mediated solubilization",
+            "Biological reduction and acidification"
+          ],
+          [
+            "Functional area",
+            "Soil and root zone",
+            "Soil and rhizosphere"
+          ]
+        ],
+        "note": "Product category: microbial biofertilizer."
+      },
+      {
+        "h": "Magnesium Solubilization Mechanism (MgSB)",
+        "web": true,
+        "table": [
+          [
+            "Mechanism",
+            "Function"
+          ],
+          [
+            "Organic acid production",
+            "Helps dissolve magnesium-bearing minerals."
+          ],
+          [
+            "Local acidification",
+            "Supports mineral dissolution by reducing local pH."
+          ],
+          [
+            "Chelation",
+            "Supports magnesium mobilization and availability."
+          ],
+          [
+            "Biological weathering",
+            "Accelerates the natural breakdown of magnesium-bearing minerals."
+          ]
+        ],
+        "note": "Organic acids described in the reference: gluconic, citric and oxalic acid. Common magnesium-bearing minerals: dolomite, talc and magnesium-containing silicates."
+      },
+      {
+        "h": "Manganese Solubilization Mechanism (MnSB)",
+        "web": true,
+        "table": [
+          [
+            "Mechanism",
+            "Function"
+          ],
+          [
+            "Reductive solubilization",
+            "Supports conversion of oxidized manganese compounds into soluble Mn²⁺."
+          ],
+          [
+            "Acidification",
+            "Organic acids reduce local pH and support mineral dissolution."
+          ],
+          [
+            "Chelation",
+            "Microbial compounds help mobilize manganese ions."
+          ]
+        ]
+      },
+      {
+        "h": "Physiological Importance of Magnesium",
+        "list": [
+          "Central component of chlorophyll.",
+          "Supports photosynthetic activity.",
+          "Activates essential plant enzymes.",
+          "Supports carbohydrate metabolism.",
+          "Contributes to protein synthesis."
+        ]
+      },
+      {
+        "h": "Physiological Importance of Manganese",
+        "list": [
+          "Supports photosynthetic water-splitting reactions.",
+          "Contributes to enzyme activation.",
+          "Supports natural antioxidant and stress-response processes."
+        ]
+      },
+      {
+        "h": "Nutrient Deficiency Management",
+        "web": true,
+        "list": [
+          "Helps address manganese-related interveinal chlorosis.",
+          "Supports manganese availability in alkaline and calcareous soils.",
+          "Improves access to magnesium held in soil minerals.",
+          "Supports healthy green leaf development."
+        ]
+      },
+      {
+        "h": "Scientific Reference Organisms",
+        "text": [
+          "Bacillus and Enterobacter species are examples of bacteria studied for magnesium solubilization; Bacillus, Pseudomonas and Enterobacter species are examples studied for manganese mobilization."
+        ],
+        "note": "These are scientific examples, not confirmed VRK Ecolife product ingredients. Actual strains and viable counts are as stated on the approved product label."
+      }
+    ],
+    "dosageNote": "Refer to the approved product label or contact our technical team for crop-specific application recommendations.",
+    "dosageNotePdf": "Follow the approved product label or consult the VRK Ecolife technical team."
+  },
+  "silicon-ferrous-solubilizing-bacteria": {
+    "type": "Biofertilizer",
+    "intro": "A combined microbial biofertilizer that mobilizes soil-bound silicon and poorly available iron into plant-available forms.",
+    "overview": [
+      "This formulation combines Silicon Solubilizing Bacteria (SiSB) and Ferrous Solubilizing Bacteria (FSB), two groups of beneficial microorganisms with distinct functions in the root zone.",
+      "Silicon Solubilizing Bacteria produce organic acids that help break down silicate-bearing minerals and release monosilicic acid (H₄SiO₄), which plants can absorb. Available silicon contributes to plant tissue strength, structural development and natural tolerance to environmental stress.",
+      "Ferrous Solubilizing Bacteria improve iron availability through siderophore production, organic acid secretion and biological reduction. This supports iron-dependent functions such as chlorophyll synthesis, photosynthesis and metabolic activity, and is particularly relevant to iron management in alkaline and calcareous soils."
+    ],
+    "benefits": [
+      {
+        "t": "Improves silicon and iron availability in the soil"
+      },
+      {
+        "t": "Supports stronger plant tissues and cell walls"
+      },
+      {
+        "t": "Supports drought and salinity tolerance"
+      },
+      {
+        "t": "Helps address iron-related chlorosis"
+      },
+      {
+        "t": "Supports chlorophyll synthesis and healthy green foliage"
+      },
+      {
+        "t": "Supports photosynthetic and metabolic activity"
+      },
+      {
+        "t": "Supports phosphorus and potassium uptake"
+      },
+      {
+        "t": "Contributes to sustainable micronutrient management"
+      }
+    ],
+    "sections": [
+      {
+        "h": "Technical Information",
+        "web": true,
+        "table": [
+          [
+            "Parameter",
+            "SiSB",
+            "FSB"
+          ],
+          [
+            "Microbial group",
+            "Silicon Solubilizing Bacteria",
+            "Ferrous Solubilizing Bacteria"
+          ],
+          [
+            "Target element",
+            "Silicon (Si)",
+            "Iron (Fe)"
+          ],
+          [
+            "Plant-available form",
+            "Monosilicic acid (H₄SiO₄)",
+            "Soluble iron: ferric (Fe³⁺) and ferrous (Fe²⁺)"
+          ],
+          [
+            "Primary mechanism",
+            "Organic acid-mediated mineral solubilization",
+            "Siderophore production, acidification and reduction"
+          ],
+          [
+            "Functional area",
+            "Soil and root zone",
+            "Soil and root zone"
+          ]
+        ],
+        "note": "Product category: microbial biofertilizer. SiSB is used here to distinguish silicon-solubilizing bacteria from sulphur-solubilizing bacteria (EcoSulf-S)."
+      },
+      {
+        "h": "Silicon Solubilization Mechanism (SiSB)",
+        "web": true,
+        "table": [
+          [
+            "Mechanism",
+            "Function"
+          ],
+          [
+            "Organic acid production",
+            "Supports silicate mineral dissolution."
+          ],
+          [
+            "Local acidification",
+            "Promotes release of soluble silicon."
+          ],
+          [
+            "Chelation",
+            "Interacts with mineral-associated cations."
+          ],
+          [
+            "Biological weathering",
+            "Supports the natural breakdown of silicate minerals."
+          ]
+        ],
+        "note": "Organic acids associated with silicon solubilization: gluconic, citric, succinic and oxalic acid."
+      },
+      {
+        "h": "Iron Mobilization Mechanism (FSB)",
+        "web": true,
+        "table": [
+          [
+            "Mechanism",
+            "Function"
+          ],
+          [
+            "Siderophore production",
+            "Microbial compounds bind ferric iron and form soluble complexes."
+          ],
+          [
+            "Organic acid production",
+            "Supports dissolution of poorly available iron compounds."
+          ],
+          [
+            "Local acidification",
+            "Helps mobilize iron in the microbial environment."
+          ],
+          [
+            "Biological reduction",
+            "Certain microorganisms convert ferric iron into ferrous iron."
+          ]
+        ]
+      },
+      {
+        "h": "Physiological Importance of Silicon",
+        "list": [
+          "Supports plant tissue and cell wall strength.",
+          "Contributes to structural development.",
+          "Supports resilience under drought and salinity stress.",
+          "Encourages efficient nutrient utilization.",
+          "Supports phosphorus and potassium nutrition."
+        ]
+      },
+      {
+        "h": "Physiological Importance of Iron",
+        "list": [
+          "Supports chlorophyll synthesis.",
+          "Contributes to photosynthetic electron-transfer processes.",
+          "Supports essential enzyme systems.",
+          "Contributes to nitrogen-related biological processes.",
+          "Supports healthy plant metabolic activity."
+        ]
+      },
+      {
+        "h": "Iron Deficiency Management",
+        "web": true,
+        "list": [
+          "Helps address nutrient-related leaf yellowing.",
+          "Supports healthy green leaf development.",
+          "Encourages photosynthetic activity.",
+          "Supports iron nutrition in soils with limited iron availability."
+        ]
+      },
+      {
+        "h": "Technical Considerations",
+        "text": [
+          "Microbial performance depends on soil conditions, pH, microbial viability and the forms of silicon and iron present in the soil.",
+          "Bacillus, Pseudomonas and Burkholderia species are examples studied for silicon solubilization; Pseudomonas, Bacillus and Acidithiobacillus species are examples discussed for iron mobilization, each with different mechanisms."
+        ],
+        "note": "These are scientific examples, not confirmed VRK Ecolife product ingredients."
+      }
+    ],
+    "dosageNote": "Refer to the approved product label or contact our technical team for crop-specific application recommendations.",
+    "dosageNotePdf": "Follow the approved product label or consult the VRK Ecolife technical team."
+  },
+  "ecobuilt-fe": {
+    "type": "Iron-solubilizing biofertilizer",
+    "intro": "A microbial formulation designed to improve iron availability and support healthy green foliage.",
+    "overview": [
+      "EcoBUILT-Fe contains iron-solubilizing bacteria identified in the company brochure as Thiobacillus ferrooxidans. It supports the conversion of poorly available soil iron into forms accessible to plants.",
+      "Improved iron nutrition supports chlorophyll formation, photosynthesis and healthy plant growth."
+    ],
+    "benefits": [
+      {
+        "t": "Supports iron availability"
+      },
+      {
+        "t": "Helps address iron-related chlorosis"
+      },
+      {
+        "t": "Supports chlorophyll formation"
+      },
+      {
+        "t": "Promotes healthy green foliage"
+      },
+      {
+        "t": "Supports photosynthesis"
+      },
+      {
+        "t": "Supports soil microbial activity"
+      }
+    ],
+    "sections": [
+      {
+        "h": "Technical Information",
+        "web": true,
+        "table": [
+          [
+            "Parameter",
+            "Details"
+          ],
+          [
+            "Product type",
+            "Iron-solubilizing biofertilizer"
+          ],
+          [
+            "Primary function",
+            "Iron solubilization and plant nutrition"
+          ],
+          [
+            "Microorganism",
+            "Thiobacillus ferrooxidans"
+          ]
+        ]
+      },
+      {
+        "h": "Agricultural Applications",
+        "web": true,
+        "list": [
+          "Iron solubilization and plant nutrition",
+          "Use only for approved crops and applications."
+        ]
+      },
+      {
+        "h": "Application Guidelines",
+        "web": true,
+        "list": [
+          "Brochure dosage: 1 litre per acre. Follow the approved label."
+        ]
+      }
+    ],
+    "dosageNote": "Brochure dosage: 1 litre per acre. Follow the approved label.",
+    "dosageNotePdf": "Brochure dosage: 1 litre per acre. Follow the approved label."
+  },
+  "ecofast": {
+    "type": "Organic residue decomposer",
+    "intro": "A biological formulation for crop residue decomposition and organic nutrient recycling.",
+    "overview": [
+      "EcoFAST is designed to support the biological breakdown of agricultural crop residues and organic materials.",
+      "Residue decomposition contributes to the recycling of organic carbon and nutrients within the soil."
+    ],
+    "benefits": [
+      {
+        "t": "Supports crop residue decomposition"
+      },
+      {
+        "t": "Promotes organic matter recycling"
+      },
+      {
+        "t": "Supports soil carbon management"
+      },
+      {
+        "t": "Supports nutrient recycling"
+      },
+      {
+        "t": "Assists agricultural residue management"
+      }
+    ],
+    "sections": [
+      {
+        "h": "Technical Information",
+        "web": true,
+        "table": [
+          [
+            "Parameter",
+            "Details"
+          ],
+          [
+            "Product type",
+            "Organic residue decomposer"
+          ],
+          [
+            "Primary function",
+            "Biological decomposition of organic residues"
+          ]
+        ]
+      },
+      {
+        "h": "Agricultural Applications",
+        "web": true,
+        "list": [
+          "Biological decomposition of organic residues",
+          "Use only for approved crops and applications."
+        ]
+      },
+      {
+        "h": "Application Guidelines",
+        "web": true,
+        "list": [
+          "Follow the approved product label and consult the VRK Ecolife technical team."
+        ]
+      }
+    ],
+    "dosageNote": "Follow the approved product label and consult the VRK Ecolife technical team.",
+    "dosageNotePdf": "Follow the approved product label and consult the VRK Ecolife technical team."
+  },
+  "ecoshield": {
+    "type": "Protective microbial formulation",
+    "intro": "A biological formulation intended to support crop protection against soil-borne fungal diseases.",
+    "overview": [
+      "EcoSHIELD is described in the company brochure as a protective microbial product for managing soil-borne fungal disease pressure.",
+      "It is intended for use within an approved integrated crop protection programme."
+    ],
+    "benefits": [
+      {
+        "t": "Supports biological crop protection"
+      },
+      {
+        "t": "Supports management of soil-borne fungal disease pressure"
+      },
+      {
+        "t": "Supports root-zone protection"
+      },
+      {
+        "t": "Suitable for integrated crop protection programmes subject to label approval"
+      }
+    ],
+    "sections": [
+      {
+        "h": "Technical Information",
+        "web": true,
+        "table": [
+          [
+            "Parameter",
+            "Details"
+          ],
+          [
+            "Product type",
+            "Protective microbial formulation"
+          ],
+          [
+            "Primary function",
+            "Biological protection against soil-borne fungal diseases"
+          ]
+        ]
+      },
+      {
+        "h": "Agricultural Applications",
+        "web": true,
+        "list": [
+          "Biological protection against soil-borne fungal diseases",
+          "Use only for approved crops and applications."
+        ]
+      },
+      {
+        "h": "Application Guidelines",
+        "web": true,
+        "list": [
+          "Follow the approved product label and consult the VRK Ecolife technical team."
+        ]
+      }
+    ],
+    "dosageNote": "Follow the approved product label and consult the VRK Ecolife technical team.",
+    "dosageNotePdf": "Follow the approved product label and consult the VRK Ecolife technical team."
+  },
+  "econema": {
+    "type": "Beneficial microbial formulation",
+    "intro": "A biological formulation intended to support root protection against harmful plant-parasitic nematodes.",
+    "overview": [
+      "EcoNEMA is described in the company brochure as a beneficial microbial product intended to protect crop roots from harmful nematodes.",
+      "It is intended for use as part of an approved integrated nematode management programme."
+    ],
+    "benefits": [
+      {
+        "t": "Supports biological nematode management"
+      },
+      {
+        "t": "Supports crop root protection"
+      },
+      {
+        "t": "Supports root-zone health"
+      },
+      {
+        "t": "Assists integrated nematode management"
+      }
+    ],
+    "sections": [
+      {
+        "h": "Technical Information",
+        "web": true,
+        "table": [
+          [
+            "Parameter",
+            "Details"
+          ],
+          [
+            "Product type",
+            "Beneficial microbial formulation"
+          ],
+          [
+            "Primary function",
+            "Biological root protection against harmful nematodes"
+          ]
+        ]
+      },
+      {
+        "h": "Agricultural Applications",
+        "web": true,
+        "list": [
+          "Biological root protection against harmful nematodes",
+          "Use only for approved crops and applications."
+        ]
+      },
+      {
+        "h": "Application Guidelines",
+        "web": true,
+        "list": [
+          "Follow the approved product label and consult the VRK Ecolife technical team."
+        ]
+      }
+    ],
+    "dosageNote": "Follow the approved product label and consult the VRK Ecolife technical team.",
+    "dosageNotePdf": "Follow the approved product label and consult the VRK Ecolife technical team."
+  },
+  "ecomix-npk": {
+    "type": "Microbial consortium",
+    "intro": "A liquid microbial consortium supporting balanced NPK nutrition and soil fertility.",
+    "overview": [
+      "EcoMix-NPK contains nitrogen-fixing, phosphorus-solubilizing and potassium-mobilizing bacteria.",
+      "The microbial consortium supports nutrient availability, root development, soil microbial activity and healthy crop growth."
+    ],
+    "benefits": [
+      {
+        "t": "Supports balanced NPK nutrition"
+      },
+      {
+        "t": "Improves soil microbial activity"
+      },
+      {
+        "t": "Supports root development"
+      },
+      {
+        "t": "Enhances nutrient availability"
+      },
+      {
+        "t": "Supports soil fertility"
+      },
+      {
+        "t": "Promotes healthy crop growth"
+      }
+    ],
+    "sections": [
+      {
+        "h": "Technical Information",
+        "web": true,
+        "table": [
+          [
+            "Parameter",
+            "Details"
+          ],
+          [
+            "Product type",
+            "Microbial consortium"
+          ],
+          [
+            "Formulation",
+            "Liquid"
+          ],
+          [
+            "Nitrogen",
+            "Nitrogen-fixing bacteria"
+          ],
+          [
+            "Phosphorus",
+            "Phosphorus-solubilizing bacteria"
+          ],
+          [
+            "Potassium",
+            "Potassium-mobilizing bacteria"
+          ]
+        ]
+      },
+      {
+        "h": "Microbial Functions",
+        "web": true,
+        "table": [
+          [
+            "Component",
+            "Function"
+          ],
+          [
+            "Nitrogen-fixing bacteria",
+            "Support nitrogen availability"
+          ],
+          [
+            "Phosphorus-solubilizing bacteria",
+            "Improve phosphorus availability"
+          ],
+          [
+            "Potassium-mobilizing bacteria",
+            "Support potassium availability"
+          ]
+        ]
+      },
+      {
+        "h": "Mode of Action",
+        "web": true,
+        "flow": [
+          "Beneficial microbial activity",
+          "Improved nutrient availability",
+          "Enhanced root nutrient absorption",
+          "Balanced crop nutrition"
+        ]
+      },
+      {
+        "h": "Application Guidelines",
+        "web": true,
+        "list": [
+          "Follow the approved product label or consult the VRK Ecolife technical team."
+        ]
+      }
+    ],
+    "dosageNote": "Follow the approved product label or consult the VRK Ecolife technical team.",
+    "dosageNotePdf": "Follow the approved product label or consult the VRK Ecolife technical team."
+  }
+}

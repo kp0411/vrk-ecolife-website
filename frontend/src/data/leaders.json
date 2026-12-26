@@ -1,0 +1,27 @@
+
+[
+  {
+    "name": "Mr. Kamlesh Patel",
+    "title": "Botanist, Farmer & Entrepreneur",
+    "bio": "Botanist, farmer and entrepreneur with over 28 years of experience in the agriculture industry.",
+    "image_url": "/images/leaders/kamlesh-patel.jpg.png",
+    "order": 0,
+    "id": "f19531fb-c083-49a0-8a16-d1df0ae600ec"
+  },
+  {
+    "name": "Mr. Ronak Merai",
+    "title": "Agricultural Scientist",
+    "bio": "Agricultural scientist with 12 years of experience as a Research & Production Manager in leading agricultural companies and 2 years of international expertise with a Japan-based company.",
+    "image_url": "/images/leaders/ronak-merai.jpg.png",
+    "order": 1,
+    "id": "85172208-99e1-4f53-9438-a7e609760fc0"
+  },
+  {
+    "name": "Mr. Vipul Talpada",
+    "title": "HR, Administration & Licensing",
+    "bio": "Over 20 years of experience in HR, administration, accounting and licensing.",
+    "image_url": "/images/leaders/vipul-talpada.jpg.png",
+    "order": 2,
+    "id": "4b35e761-185f-453e-bfc6-41a3cedf5b6f"
+  }
+]

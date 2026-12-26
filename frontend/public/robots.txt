@@ -1,0 +1,8 @@
+User-agent: *
+Allow: /
+Disallow: /admin
+Disallow: /sign-in
+Disallow: /sign-up
+
+Sitemap: https://www.vrkecolife.com/sitemap.xml
+Sitemap: https://www.vrkecolife.com/api/sitemap.xml
